@@ -1,0 +1,3214 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+public/
+  vite.svg
+src/
+  assets/
+    6c53a54217133157ccbedab0ddadea74b08cd0a2.png
+    7bffcd06615789814644df8d80da1e6f680da5a1.png
+    about.png
+    appeal.png
+    awadA.png
+    awadB.png
+    awadC.png
+    awadD.png
+    awadE.png
+    awadspic.png
+    bannercover.png
+    bannercover1.png
+    bannercover2.png
+    cetrac.png
+    chpb.png
+    cover.png
+    epayments.png
+    facility.png
+    facts.png
+    first.png
+    govelogoo.png
+    Group 6844.png
+    Group 6845.png
+    Group 6846.png
+    Group 6848.png
+    Group 6892.png
+    Group 6902 (4).png
+    Group 6902.png
+    image 15.png
+    image 22.png
+    image10.png
+    image11.png
+    image12.png
+    image20.png
+    Logo.png
+    otc.png
+    payments.png
+    publication.png
+    react.svg
+    Rectangle 1328 (1).png
+    Rectangle 1328.png
+    registration.png
+    research.png
+    research1.png
+    research2.png
+    research3.png
+    sd.png
+    second.png
+    slide1.png
+    slide2.png
+    slide3.png
+    Sri_Lanka_Government2.png
+    Srilanka_flag.png
+    ssad.png
+    third.png
+    wd.png
+    ww.png
+  Components/
+    Aboutus/
+      AwardCard.jsx
+      AwardsCarousel.jsx
+      Section.jsx
+    Features/
+      ScrollToTop.jsx
+    Homepage/
+      Awads.jsx
+      AwesomeStatsSection.jsx
+      EventsNews.jsx
+      FacilityBooking.jsx
+      HeroSlider.jsx
+      Home.jsx
+      OnlinePayments.jsx
+      QuickAction.jsx
+      Research.jsx
+      slidesData.jsx
+      SubInstitutes.jsx
+    IndustryInfo/
+      DecorationSection.jsx
+      InfoCard.jsx
+    Regularityinfo/
+      RegularityInfo.jsx
+      SectionCard.jsx
+    Services/
+      CardGrid.jsx
+      CertificateSearch.jsx
+      FilterBar.jsx
+      Pagination.jsx
+      Tabs.jsx
+    Support/
+      ContactSection.jsx
+      FAQSection.jsx
+      Support.jsx
+    TrainingandCertification/
+      CertificationTracking.jsx
+      TrainingandCertification.jsx
+      TrainingCard.jsx
+      TrainingTab.jsx
+    AboutUs.jsx
+    BannerSection.jsx
+    Footer.jsx
+    Header.jsx
+    IndustryInfo.jsx
+    RegularityInfo.jsx
+    Researchpage.jsx
+    Services.jsx
+    Support.jsx
+    Training.jsx
+  App.css
+  App.jsx
+  index.css
+  main.jsx
+.gitignore
+eslint.config.js
+index.html
+package.json
+postcss.config.js
+README.md
+tailwind.config.js
+vite.config.js
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path="public/vite.svg">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--logos" width="31.88" height="32" preserveAspectRatio="xMidYMid meet" viewBox="0 0 256 257"><defs><linearGradient id="IconifyId1813088fe1fbc01fb466" x1="-.828%" x2="57.636%" y1="7.652%" y2="78.411%"><stop offset="0%" stop-color="#41D1FF"></stop><stop offset="100%" stop-color="#BD34FE"></stop></linearGradient><linearGradient id="IconifyId1813088fe1fbc01fb467" x1="43.376%" x2="50.316%" y1="2.242%" y2="89.03%"><stop offset="0%" stop-color="#FFEA83"></stop><stop offset="8.333%" stop-color="#FFDD35"></stop><stop offset="100%" stop-color="#FFA800"></stop></linearGradient></defs><path fill="url(#IconifyId1813088fe1fbc01fb466)" d="M255.153 37.938L134.897 252.976c-2.483 4.44-8.862 4.466-11.382.048L.875 37.958c-2.746-4.814 1.371-10.646 6.827-9.67l120.385 21.517a6.537 6.537 0 0 0 2.322-.004l117.867-21.483c5.438-.991 9.574 4.796 6.877 9.62Z"></path><path fill="url(#IconifyId1813088fe1fbc01fb467)" d="M185.432.063L96.44 17.501a3.268 3.268 0 0 0-2.634 3.014l-5.474 92.456a3.268 3.268 0 0 0 3.997 3.378l24.777-5.718c2.318-.535 4.413 1.507 3.936 3.838l-7.361 36.047c-.495 2.426 1.782 4.5 4.151 3.78l15.304-4.649c2.372-.72 4.652 1.36 4.15 3.788l-11.698 56.621c-.732 3.542 3.979 5.473 5.943 2.437l1.313-2.028l72.516-144.72c1.215-2.423-.88-5.186-3.54-4.672l-25.505 4.922c-2.396.462-4.435-1.77-3.759-4.114l16.646-57.705c.677-2.35-1.37-4.583-3.769-4.113Z"></path></svg>
+</file>
+
+<file path="src/assets/react.svg">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--logos" width="35.93" height="32" preserveAspectRatio="xMidYMid meet" viewBox="0 0 256 228"><path fill="#00D8FF" d="M210.483 73.824a171.49 171.49 0 0 0-8.24-2.597c.465-1.9.893-3.777 1.273-5.621c6.238-30.281 2.16-54.676-11.769-62.708c-13.355-7.7-35.196.329-57.254 19.526a171.23 171.23 0 0 0-6.375 5.848a155.866 155.866 0 0 0-4.241-3.917C100.759 3.829 77.587-4.822 63.673 3.233C50.33 10.957 46.379 33.89 51.995 62.588a170.974 170.974 0 0 0 1.892 8.48c-3.28.932-6.445 1.924-9.474 2.98C17.309 83.498 0 98.307 0 113.668c0 15.865 18.582 31.778 46.812 41.427a145.52 145.52 0 0 0 6.921 2.165a167.467 167.467 0 0 0-2.01 9.138c-5.354 28.2-1.173 50.591 12.134 58.266c13.744 7.926 36.812-.22 59.273-19.855a145.567 145.567 0 0 0 5.342-4.923a168.064 168.064 0 0 0 6.92 6.314c21.758 18.722 43.246 26.282 56.54 18.586c13.731-7.949 18.194-32.003 12.4-61.268a145.016 145.016 0 0 0-1.535-6.842c1.62-.48 3.21-.974 4.76-1.488c29.348-9.723 48.443-25.443 48.443-41.52c0-15.417-17.868-30.326-45.517-39.844Zm-6.365 70.984c-1.4.463-2.836.91-4.3 1.345c-3.24-10.257-7.612-21.163-12.963-32.432c5.106-11 9.31-21.767 12.459-31.957c2.619.758 5.16 1.557 7.61 2.4c23.69 8.156 38.14 20.213 38.14 29.504c0 9.896-15.606 22.743-40.946 31.14Zm-10.514 20.834c2.562 12.94 2.927 24.64 1.23 33.787c-1.524 8.219-4.59 13.698-8.382 15.893c-8.067 4.67-25.32-1.4-43.927-17.412a156.726 156.726 0 0 1-6.437-5.87c7.214-7.889 14.423-17.06 21.459-27.246c12.376-1.098 24.068-2.894 34.671-5.345a134.17 134.17 0 0 1 1.386 6.193ZM87.276 214.515c-7.882 2.783-14.16 2.863-17.955.675c-8.075-4.657-11.432-22.636-6.853-46.752a156.923 156.923 0 0 1 1.869-8.499c10.486 2.32 22.093 3.988 34.498 4.994c7.084 9.967 14.501 19.128 21.976 27.15a134.668 134.668 0 0 1-4.877 4.492c-9.933 8.682-19.886 14.842-28.658 17.94ZM50.35 144.747c-12.483-4.267-22.792-9.812-29.858-15.863c-6.35-5.437-9.555-10.836-9.555-15.216c0-9.322 13.897-21.212 37.076-29.293c2.813-.98 5.757-1.905 8.812-2.773c3.204 10.42 7.406 21.315 12.477 32.332c-5.137 11.18-9.399 22.249-12.634 32.792a134.718 134.718 0 0 1-6.318-1.979Zm12.378-84.26c-4.811-24.587-1.616-43.134 6.425-47.789c8.564-4.958 27.502 2.111 47.463 19.835a144.318 144.318 0 0 1 3.841 3.545c-7.438 7.987-14.787 17.08-21.808 26.988c-12.04 1.116-23.565 2.908-34.161 5.309a160.342 160.342 0 0 1-1.76-7.887Zm110.427 27.268a347.8 347.8 0 0 0-7.785-12.803c8.168 1.033 15.994 2.404 23.343 4.08c-2.206 7.072-4.956 14.465-8.193 22.045a381.151 381.151 0 0 0-7.365-13.322Zm-45.032-43.861c5.044 5.465 10.096 11.566 15.065 18.186a322.04 322.04 0 0 0-30.257-.006c4.974-6.559 10.069-12.652 15.192-18.18ZM82.802 87.83a323.167 323.167 0 0 0-7.227 13.238c-3.184-7.553-5.909-14.98-8.134-22.152c7.304-1.634 15.093-2.97 23.209-3.984a321.524 321.524 0 0 0-7.848 12.897Zm8.081 65.352c-8.385-.936-16.291-2.203-23.593-3.793c2.26-7.3 5.045-14.885 8.298-22.6a321.187 321.187 0 0 0 7.257 13.246c2.594 4.48 5.28 8.868 8.038 13.147Zm37.542 31.03c-5.184-5.592-10.354-11.779-15.403-18.433c4.902.192 9.899.29 14.978.29c5.218 0 10.376-.117 15.453-.343c-4.985 6.774-10.018 12.97-15.028 18.486Zm52.198-57.817c3.422 7.8 6.306 15.345 8.596 22.52c-7.422 1.694-15.436 3.058-23.88 4.071a382.417 382.417 0 0 0 7.859-13.026a347.403 347.403 0 0 0 7.425-13.565Zm-16.898 8.101a358.557 358.557 0 0 1-12.281 19.815a329.4 329.4 0 0 1-23.444.823c-7.967 0-15.716-.248-23.178-.732a310.202 310.202 0 0 1-12.513-19.846h.001a307.41 307.41 0 0 1-10.923-20.627a310.278 310.278 0 0 1 10.89-20.637l-.001.001a307.318 307.318 0 0 1 12.413-19.761c7.613-.576 15.42-.876 23.31-.876H128c7.926 0 15.743.303 23.354.883a329.357 329.357 0 0 1 12.335 19.695a358.489 358.489 0 0 1 11.036 20.54a329.472 329.472 0 0 1-11 20.722Zm22.56-122.124c8.572 4.944 11.906 24.881 6.52 51.026c-.344 1.668-.73 3.367-1.15 5.09c-10.622-2.452-22.155-4.275-34.23-5.408c-7.034-10.017-14.323-19.124-21.64-27.008a160.789 160.789 0 0 1 5.888-5.4c18.9-16.447 36.564-22.941 44.612-18.3ZM128 90.808c12.625 0 22.86 10.235 22.86 22.86s-10.235 22.86-22.86 22.86s-22.86-10.235-22.86-22.86s10.235-22.86 22.86-22.86Z"></path></svg>
+</file>
+
+<file path="src/Components/Aboutus/AwardCard.jsx">
+import React from "react";
+
+const AwardCard = ({ image, title = "CIDA Award Program", description = "Ut enim ad minim veniam..." }) => {
+  return (
+    <div className="bg-white rounded-2xl shadow border border-gray-200">
+      <img
+        src={image}
+        alt={title}
+        className="w-full h-48 object-fill p-2 rounded-2xl"
+      />
+      <div className="p-4">
+        <h3 className="font-medium text-gray-900">{title}</h3>
+        <p className="text-sm text-gray-600 mt-1">{description}</p>
+        <div className="mt-4">
+          <button className="inline-flex items-center px-3 py-1 bg-[#8DC63E] text-white text-sm font-medium rounded-full hover:bg-green-600">
+            See More ➔
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default AwardCard;
+</file>
+
+<file path="src/Components/Aboutus/AwardsCarousel.jsx">
+import React, { useRef, useEffect } from "react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
+
+const AwardsCarousel = ({ awards }) => {
+  const carouselRef = useRef(null);
+
+  useEffect(() => {
+    const carousel = carouselRef.current;
+    if (!carousel) return;
+
+    const interval = setInterval(() => {
+      const maxScroll = carousel.scrollWidth - carousel.clientWidth;
+      if (carousel.scrollLeft >= maxScroll) {
+        carousel.scrollTo({ left: 0, behavior: "smooth" });
+      } else {
+        carousel.scrollBy({ left: 288 + 16, behavior: "smooth" });
+      }
+    }, 3000);
+
+    return () => clearInterval(interval);
+  }, []);
+
+  const scrollLeft = () =>
+    carouselRef.current?.scrollBy({ left: -(288 + 16), behavior: "smooth" });
+  const scrollRight = () =>
+    carouselRef.current?.scrollBy({ left: 288 + 16, behavior: "smooth" });
+
+  return (
+    <div className="w-full bg-[#8DC63E1A] py-12 rounded-none mt-12">
+      <div className="text-center mb-8">
+        <h2 className="text-[#8DC63E] font-bold text-lg mb-2">Our Awards</h2>
+        <h1 className="text-3xl font-bold text-gray-800 mb-4">Our Previous Awardees</h1>
+        <p className="text-gray-600 max-w-3xl mx-auto px-4">
+          Lorem ipsum is simply dummy text of the printing and typesetting industry.
+        </p>
+      </div>
+
+      <div className="overflow-hidden relative">
+        <div ref={carouselRef} className="flex gap-4 px-4 overflow-x-auto scroll-smooth">
+          {[...awards, ...awards].map((src, index) => (
+            <div key={index} className="flex-shrink-0 w-72 rounded-lg overflow-hidden">
+              <img
+                src={src.trim()}
+                alt={`Award ${index + 1}`}
+                className="w-full h-48 object-fill hover:scale-105 transition-transform duration-300"
+              />
+            </div>
+          ))}
+        </div>
+
+        <button onClick={scrollLeft} className="absolute left-0 top-1/2 transform -translate-y-1/2 bg-white p-3 rounded-full shadow-md ml-2 hover:bg-green-500 hover:text-white">
+          <ChevronLeft className="w-6 h-6" />
+        </button>
+        <button onClick={scrollRight} className="absolute right-0 top-1/2 transform -translate-y-1/2 bg-white p-3 rounded-full shadow-md mr-2 hover:bg-green-500 hover:text-white">
+          <ChevronRight className="w-6 h-6" />
+        </button>
+      </div>
+    </div>
+  );
+};
+
+export default AwardsCarousel;
+</file>
+
+<file path="src/Components/Aboutus/Section.jsx">
+import React from "react";
+
+const Section = ({ title, subtitle, description, image, reverse = false, buttonLabel = "Learn More" }) => {
+  return (
+    <section className="mb-16">
+      <div className={`flex flex-col ${reverse ? 'md:flex-row-reverse' : 'md:flex-row'} bg-white overflow-hidden rounded-xl items-center gap-6`}>
+        <div className="md:w-1/2 p-6 md:p-8 flex flex-col justify-center">
+          <h3 className="text-sm font-semibold text-[#8DC63E] mb-2">Explore Access</h3>
+          <h2 className="text-2xl md:text-4xl font-bold text-[#818285] mb-4">
+            CIDA <span className="text-[#8DC63E]">{title}</span>
+          </h2>
+          <p className="text-[#818285] mb-6 text-left text-sm md:text-base leading-relaxed">
+            {description}
+          </p>
+          <button className="bg-[#8DC63E] hover:bg-green-700 text-white font-bold py-2 px-6 rounded-full transition duration-300 flex items-center w-max text-sm md:text-base">
+            {buttonLabel}
+          </button>
+        </div>
+        <div className="md:w-1/2 p-4 flex justify-center">
+          <img
+            src={image}
+            alt={title}
+            className="w-full h-[300px] md:h-[400px] object-fill rounded-lg"
+          />
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Section;
+</file>
+
+<file path="src/Components/Features/ScrollToTop.jsx">
+import { useEffect } from "react";
+import { useLocation } from "react-router-dom";
+
+const ScrollToTop = () => {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "smooth" }); // Smooth scroll to top
+  }, [pathname]);
+
+  return null;
+};
+
+export default ScrollToTop;
+</file>
+
+<file path="src/Components/Homepage/Awads.jsx">
+import React, { useEffect, useRef, useState } from "react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
+
+import awrd1 from "../../assets/image 22.png";
+import awrd2 from "../../assets/awadB.png";
+import awrd3 from "../../assets/awadD.png";
+import awrd4 from "../../assets/awadE.png";
+
+import Awadspic from "../../assets/awadspic.png";
+
+const Awads = () => {
+  return (
+    <div className="container mx-auto px-4 py-10 max-w-6xl">
+      <ImageGallery />
+      <AwardsSection />
+    </div>
+  );
+};
+
+const ImageGallery = () => {
+  return (
+    <div className="mt-[50px]">
+      <div className="flex flex-col md:flex-row items-start gap-8">
+        <div className="md:w-1/2">
+          <img src={Awadspic} alt="Image Gallery" className="w-full h-auto" />
+        </div>
+        <div className="md:w-1/2 font-Poppins mt-[100px]">
+          <p className="text-[#8DC63E] leading-tight font-bold m-0">
+            Explore our Image Gallery
+          </p>
+          <h4 className="text-[50px] font-semibold leading-tight text-[#8DC63E] m-0">
+            <span className="text-[#818285]">Our Image</span> Gallery
+          </h4>
+          <p className="text-gray-600 mt-2 leading-snug">
+            Lorem Ipsum is simply dummy text of the printing and typesetting
+            industry. Lorem Ipsum has been the industry's standard dummy text
+            ever since.
+          </p>
+          <button className="bg-white border border-[#8DC63E] text-[#8DC63E] px-7 py-1 mt-5 rounded-full hover:bg-green-50 transition-colors">
+            See More
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+const AwardsSection = () => {
+  const awards = [
+    { id: 1, img: awrd1, title: "Award 1" },
+    { id: 2, img: awrd2, title: "Award 2" },
+    { id: 3, img: awrd3, title: "Award 3" },
+    { id: 4, img: awrd4, title: "Award 4" },
+    { id: 5, img: awrd1, title: "Award 5" },
+    { id: 6, img: awrd2, title: "Award 6" },
+    { id: 7, img: awrd3, title: "Award 7" },
+    { id: 8, img: awrd4, title: "Award 8" },
+  ];
+
+  const scrollRef = useRef(null);
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const itemsPerPage = 4;
+
+  const scroll = (direction) => {
+    if (!scrollRef.current) return;
+    const container = scrollRef.current;
+    const scrollAmount = container.clientWidth;
+
+    container.scrollBy({
+      left: direction === "right" ? scrollAmount : -scrollAmount,
+      behavior: "smooth",
+    });
+  };
+
+  useEffect(() => {
+    const container = scrollRef.current;
+    if (!container) return;
+
+    const interval = setInterval(() => {
+      const maxIndex = Math.ceil(awards.length / itemsPerPage) - 1;
+      setCurrentIndex((prev) => {
+        const next = prev >= maxIndex ? 0 : prev + 1;
+        container.scrollTo({ left: next * container.clientWidth, behavior: "smooth" });
+        return next;
+      });
+    }, 3000);
+
+    return () => clearInterval(interval);
+  }, [awards.length]);
+
+  return (
+    <div className="mt-[150px]">
+      <h2 className="text-l font-medium text-[#8DC63E] text-center">Explore Awards</h2>
+      <h1 className="text-5xl font-m text-center mb-10 relative text-[#666666]">
+        Our Awards
+        <span className="absolute left-1/2 -bottom-[5px] w-12 h-1 bg-[#8DC63E] -translate-x-1/2"></span>
+      </h1>
+
+      <div className="relative group">
+        <button
+          onClick={() => scroll("left")}
+          className="absolute left-4 top-1/2 -translate-y-1/2 bg-[#8DC63E4D]/40 backdrop-blur-md rounded-full p-3 shadow-lg hover:scale-110 transition-transform duration-300 z-10"
+        >
+          <ChevronLeft className="w-6 h-6 text-[#8DC63E]" />
+        </button>
+
+        <div
+          ref={scrollRef}
+          className="flex gap-4 overflow-x-auto px-8 scroll-smooth snap-x snap-mandatory"
+          style={{
+            scrollbarWidth: "none",
+            msOverflowStyle: "none",
+          }}
+        >
+          {awards.map((award) => (
+            <div
+              key={award.id}
+              className="flex-shrink-0 snap-start w-64 md:w-56 sm:w-48"
+            >
+              <div className="w-full h-64 md:h-56 sm:h-48 rounded-lg overflow-hidden shadow-md">
+                <img
+                  src={award.img}
+                  alt={award.title}
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <p className="text-center text-sm mt-2 font-medium text-gray-700">
+                {award.title}
+              </p>
+            </div>
+          ))}
+        </div>
+
+        <button
+          onClick={() => scroll("right")}
+          className="absolute right-4 top-1/2 -translate-y-1/2 bg-[#8DC63E4D]/40 backdrop-blur-md rounded-full p-3 hover:scale-110 transition-transform duration-300 z-10"
+        >
+          <ChevronRight className="w-6 h-6 text-[#8DC63E]" />
+        </button>
+      </div>
+
+      <div className="flex justify-center mt-4 space-x-2">
+        {Array.from({ length: Math.ceil(awards.length / itemsPerPage) }).map(
+          (_, i) => (
+            <div
+              key={i}
+              className={`w-3 h-3 rounded-full transition-all duration-300 ${
+                i === currentIndex ? "bg-gray-800 scale-110" : "bg-gray-300"
+              }`}
+            />
+          )
+        )}
+      </div>
+
+      {/* Hide scrollbar for Chrome, Safari, Opera */}
+      <style>
+        {`
+          div::-webkit-scrollbar {
+            display: none;
+          }
+        `}
+      </style>
+    </div>
+  );
+};
+
+export default Awads;
+</file>
+
+<file path="src/Components/Homepage/AwesomeStatsSection.jsx">
+import React from 'react';
+import factsImg from '../../assets/facts.png';
+
+const AwesomeStatsSection = () => {
+  // Replace this with your actual background image URL or import the image.
+  // Example: import constructionImage from './assets/construction-bg.jpg';
+  // Then use: style={{ backgroundImage: `url(${constructionImage})` }}
+  const backgroundImage = factsImg;
+  return (
+    <section
+      className="relative bg-cover bg-center text-white py-16 md:py-24 lg:py-32 px-4"
+      style={{ backgroundImage: `url(${backgroundImage})` }}
+    >
+      {/* Dark overlay for better text readability */}
+      <div className="absolute inset-0 bg-black opacity-20 z-0"></div>
+
+      <div className="relative z-10 container mx-auto flex flex-col ">
+        {/* Main Title */}
+        <div className='ml-20 pl-20'>
+        <h1 className="text-4xl sm:text-4xl lg:text-5xl font-semibold text-left mb-4 tracking-tight">
+          AWESOME FACTS IN CIDA
+        </h1>
+
+        {/* Subtitle */}
+        <p className="text-xl sm:text-2xl lg:text-3xl text-[#8DC63E] text-left mb-16 font-popins">
+          Construction Industry Development Authority
+        </p>
+        </div>
+
+        {/* Stats Row */}
+        <div className="flex flex-col md:flex-row justify-around w-full">
+
+          {/* Stat 1 */}
+          <div className="flex flex-col items-center text-center mb-12 md:mb-0 px-4">
+            <div className="flex items-baseline">
+              <span className="text-5xl sm:text-6xl lg:text-5xl font-semibold mr-3">123,546</span>
+              <span className="text-4xl sm:text-5xl lg:text-6xl text-[#8DC63E] font-extrabold">+</span>
+            </div>
+            <p className="text-lg sm:text-xl lg:text-2xl text-gray-300 mt-3 mr-6">AWESOME FACTS</p>
+          </div>
+
+          {/* Stat 2 */}
+          <div className="flex flex-col items-center text-center mb-12 md:mb-0 px-4">
+            <div className="flex items-baseline">
+              <span className="text-5xl sm:text-6xl lg:text-5xl font-semibold mr-3">10,234</span>
+              <span className="text-4xl sm:text-5xl lg:text-6xl text-[#8DC63E] font-extrabold">+</span>
+            </div>
+            <p className="text-lg sm:text-xl lg:text-2xl text-gray-300 mt-3">AWESOME FACTS</p>
+          </div>
+
+          {/* Stat 3 */}
+          <div className="flex flex-col items-center text-center px-4">
+            <div className="flex items-baseline">
+              <span className="text-5xl sm:text-6xl lg:text-5xl font-semibold mr-3">3,000</span>
+              <span className="text-4xl sm:text-5xl lg:text-6xl text-[#8DC63E] font-extrabold">+</span>
+            </div>
+            <p className="text-lg sm:text-xl lg:text-2xl text-gray-300 mt-3 ml-3">AWESOME FACTS</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default AwesomeStatsSection;
+</file>
+
+<file path="src/Components/Homepage/EventsNews.jsx">
+import React, { useState, useEffect } from "react";
+import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
+
+import Firstimg from "../../assets/first.png";
+import Secondimg from "../../assets/second.png";
+import Thirdimg from "../../assets/third.png";
+
+const EventsNews = () => {
+  const events = [
+    {
+      title: "Construction Industry Developed in Sri Lanka",
+      description:
+        "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since.",
+      date: "20 Jan 2025",
+      time: "JULI NOW",
+      image: Firstimg,
+    },
+    {
+      title: "Construction Industry Developed in Sri Lanka",
+      description:
+        "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since.",
+      date: "20 Jan 2025",
+      time: "50 min App",
+      image: Secondimg,
+    },
+    {
+      title: "Construction Industry Developed in Sri Lanka",
+      description:
+        "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since.",
+      date: "22 Jan 2025",
+      time: "60.40 pm",
+      image: Thirdimg,
+    },
+  ];
+
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const [slidesPerView, setSlidesPerView] = useState(3);
+
+  // Handle responsive slides per view
+  useEffect(() => {
+    const handleResize = () => {
+      if (window.innerWidth >= 1024) {
+        setSlidesPerView(3);
+      } else if (window.innerWidth >= 768) {
+        setSlidesPerView(2);
+      } else {
+        setSlidesPerView(1);
+      }
+    };
+
+    handleResize();
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
+  const nextSlide = () => {
+    setCurrentIndex((prevIndex) =>
+      prevIndex === events.length - slidesPerView ? 0 : prevIndex + 1
+    );
+  };
+
+  const prevSlide = () => {
+    setCurrentIndex((prevIndex) =>
+      prevIndex === 0 ? events.length - slidesPerView : prevIndex - 1
+    );
+  };
+
+  return (
+    <div className=" mx-auto font-sans    py-6 px-10 md:px-16">
+      {/* Header Section */}
+      <div className="mb-12 text-center sm:text-left">
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h2 className="font-bold text-[#8DC63E] mb-2 text-xl sm:text-2xl">
+              Events and News
+            </h2>
+            <h1 className="text-5xl sm:text-5xl font-semibold text-[#818285] mb-4">
+              CIDA Latest Events <span className="text-[#8DC63E]">& News</span>
+            </h1>
+            <p className="text-[#818285] max-w-2xl">
+              Stay updated with the latest events and news from our
+              organization. Explore what's happening and never miss out!
+            </p>
+          </div>
+
+          {/* Navigation Arrows */}
+          <div className="flex space-x-4 mt-6 sm:mt-0">
+            <button
+              onClick={prevSlide}
+              className="bg-[#8DC63E] hover:bg-[#7ab536] p-3 rounded-full shadow-lg transition-all duration-300 transform hover:scale-110"
+              aria-label="Previous slide"
+            >
+              <FiChevronLeft className="w-6 h-6 text-white" />
+            </button>
+            <button
+              onClick={nextSlide}
+              className="bg-[#8DC63E] hover:bg-[#7ab536] p-3 rounded-full shadow-lg transition-all duration-300 transform hover:scale-110"
+              aria-label="Next slide"
+            >
+              <FiChevronRight className="w-6 h-6 text-white" />
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {/* Slider Container */}
+      <div className="relative">
+        <div className="overflow-hidden">
+          <div
+            className="flex transition-transform duration-500 ease-in-out"
+            style={{
+              transform: `translateX(-${
+                currentIndex * (100 / slidesPerView)
+              }%)`,
+            }}
+          >
+            {events.map((event, index) => (
+              <div
+                key={index}
+                className={`flex-shrink-0 px-4 ${
+                  slidesPerView === 1
+                    ? "w-full"
+                    : slidesPerView === 2
+                    ? "w-1/2"
+                    : "w-1/3"
+                }`}
+              >
+                <div className="bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 h-full flex flex-col overflow-hidden transform hover:-translate-y-1">
+                  <div className="relative">
+                    <img
+                      src={event.image}
+                      alt={event.title}
+                      className="w-full h-48 object-cover"
+                    />
+                    <div className="absolute top-4 right-4 bg-[#8DC63E] text-white px-3 py-1 rounded-full text-sm font-medium">
+                      {event.date}
+                    </div>
+                  </div>
+                  <div className="p-6 flex-grow flex flex-col">
+                    <h4 className="text-xl font-bold text-gray-900 mb-3">
+                      {event.title}
+                    </h4>
+                    <p className="text-gray-600 mb-4 flex-grow">
+                      {event.description}
+                    </p>
+                    <div className="flex justify-between items-center mt-auto">
+                      <span className="text-gray-500 font-medium">
+                        {event.time}
+                      </span>
+                      <button className="text-[#8DC63E] hover:text-[#7ab536] bg-transparent hover:bg-green-50 px-4 py-2 rounded-full font-semibold transition-colors duration-300 border border-[#8DC63E]">
+                        See More
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      {/* Dots Indicator */}
+      <div className="flex justify-center mt-10 space-x-2">
+        {Array.from({ length: events.length - slidesPerView + 1 }).map(
+          (_, index) => (
+            <button
+              key={index}
+              onClick={() => setCurrentIndex(index)}
+              className={`w-3 h-3 rounded-full transition-all duration-300 ${
+                currentIndex === index ? "bg-[#8DC63E] w-8" : "bg-gray-300"
+              }`}
+              aria-label={`Go to slide ${index + 1}`}
+            />
+          )
+        )}
+      </div>
+    </div>
+  );
+};
+
+export default EventsNews;
+</file>
+
+<file path="src/Components/Homepage/FacilityBooking.jsx">
+import React from "react";
+import FacilityImg from "../../assets/facility.png";
+
+const FacilityBooking = () => {
+  const facilities = [
+    { id: 1, name: "Auditorium", number: "01" },
+    { id: 2, name: "Seminar Rooms", number: "02" },
+    { id: 3, name: "VIP Room", number: "03" },
+  ];
+
+  return (
+    <div className=" max-w-auto mx-auto flex items-center justify-center py-10    px-10 md:px-16">
+      <div className="flex flex-col lg:flex-row items-start w-full gap-12">
+        {/* Left Section: Facility List */}
+        <div className="flex flex-col w-full lg:w-1/2 items-end">
+          {facilities.map((facility) => (
+            <div
+              key={facility.id}
+              className="flex items-center justify-end gap-8 mb-16 last:mb-0"
+            >
+              <div className="text-right">
+                {/* Facility Name */}
+                <h2 className="text-[#818285] text-6xl font-bold leading-tight mt-2">
+                  {facility.name}
+                </h2>
+                {/* Quick Access Link */}
+                <p className="text-[#818285] text-xl mb-16 mt-4">
+                  Quick Access
+                </p>
+              </div>
+
+              {/* Number Indicator Box */}
+              <div className="flex items-center justify-center w-24 h-24 rounded-3xl font-extrabold text-4xl text-white bg-[#8DC63E] mb-16">
+                {facility.number}
+              </div>
+            </div>
+          ))}
+        </div>
+
+        {/* Right Section: Facility Bookings Info */}
+        <div className="flex flex-col w-full lg:w-1/2 lg:pl-8">
+          {/* Explore Facility Text */}
+          <span className="text-[#8DC63E] text-base font-semibold mb-2 tracking-wider">
+            Explore Facility
+          </span>
+
+          {/* Facility Bookings Title */}
+          <h1 className="text-[#818285] text-4xl font-bold mb-4 leading-tight">
+            Facility Bookings
+          </h1>
+
+          {/* Description Paragraph */}
+          <p className="text-[#818285] text-lg mb-6 leading-relaxed">
+            Lorem Ipsum is simply dummy text of the printing and typesetting
+            industry. Lorem Ipsum has been the industry's standard
+          </p>
+
+          {/* Image and Green background container */}
+          <div className="relative w-full max-w-xl lg:max-w-none">
+            {/* Green background element */}
+            {/* This element is positioned absolutely behind the image.
+                It has rounded top-left and bottom-left corners, matching the image's clipping.
+                It extends to the right and bottom of the image container, and has a custom curve on the bottom-right.
+            */}
+
+            {/* Image container with clipping */}
+            {/* The image itself is placed inside a div that clips its overflow and applies rounded corners on the left. */}
+            <div>
+              <img
+                src={FacilityImg}
+                alt="Facility Image"
+                className="w-full h-auto"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default FacilityBooking;
+</file>
+
+<file path="src/Components/Homepage/HeroSlider.jsx">
+import React, { useState, useEffect } from "react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faArrowLeft, faArrowRight } from "@fortawesome/free-solid-svg-icons";
+
+const slides = [
+  {
+    image: "slide1.png",
+    title1: "The ",
+    titleend: "Smart",
+    title2: "Choice For",
+    titleend2: " Future",
+    subtitle:
+      "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+    buttonText1: "Get Start",
+    buttonText2: "Our rate",
+  },
+  {
+    image: "slide2.png",
+    title1: "Building ",
+    titleend: "Dreams",
+    title2: "Creating your ",
+    titleend2: " Futures",
+    subtitle:
+      "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+    buttonText1: "Get Start",
+    buttonText2: "Our rate",
+  },
+  {
+    image: "slide3.png",
+    title1: "Empowering ",
+    titleend: "your Ideas",
+    title2: "Inspiring ",
+    titleend2: " of Growth",
+    subtitle:
+      "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+    buttonText1: "Get Start",
+    buttonText2: "Our rate",
+  },
+];
+
+const HeroSlider = () => {
+  const [currentSlide, setCurrentSlide] = useState(0);
+
+  // Auto slide every 5 seconds
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentSlide((prev) => (prev + 1) % slides.length);
+    }, 5000);
+    return () => clearInterval(interval);
+  }, []);
+
+  const prevSlide = () => {
+    setCurrentSlide((prev) => (prev - 1 + slides.length) % slides.length);
+  };
+
+  const nextSlide = () => {
+    setCurrentSlide((prev) => (prev + 1) % slides.length);
+  };
+
+  return (
+    <section className="relative pb-15 mb-10 pt-20">
+      <div className="relative h-screen overflow-hidden">
+        {slides.map((slide, index) => (
+          <div
+            key={index}
+            className={`absolute inset-0 bg-cover bg-center transition-opacity duration-1000 ${
+              index === currentSlide ? "opacity-100" : "opacity-0"
+            }`}
+            style={{ backgroundImage: `url(/src/assets/${slide.image})` }}
+          >
+            <div className="mx-10 md:mx-16 flex flex-col md:flex-row items-center justify-between gap-12 pt-20">
+              <div className="md:w-1/2 ml-0 md:ml-20 mb-2">
+                <h1 className="text-6xl font-bold mb-6 text-white">
+                  {slide.title1}
+                  <span className="text-[#8DC63E]">{slide.titleend}</span>
+                </h1>
+                <h2 className="text-6xl font-bold mb-6 text-white">
+                  {slide.title2}
+                  <span className="text-[#8DC63E]">{slide.titleend2}</span>
+                </h2>
+                <p className="text-xl text-white mb-4">{slide.subtitle}</p>
+                <div>
+                  <a
+                    href="/shop"
+                    className="inline-block bg-[#8DC63E] text-white px-14 py-3 mr-5 rounded-full transition"
+                  >
+                    {slide.buttonText1}
+                  </a>
+                  <a
+                    href="/shop"
+                    className="inline-block bg-white text-[#8DC63E] px-8 py-3 rounded-full border-2 border-[#8DC63E] transition"
+                  >
+                    {slide.buttonText2}
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        ))}
+
+        {/* Arrows */}
+        <button
+          onClick={prevSlide}
+          className="absolute top-1/2 left-4 transform -translate-y-1/2 z-10 bg-white text-black rounded-md p-2 shadow hover:bg-[#8DC63E] hover:text-white transition"
+        >
+          <FontAwesomeIcon icon={faArrowLeft} />
+        </button>
+
+        <button
+          onClick={nextSlide}
+          className="absolute top-1/2 right-4 transform -translate-y-1/2 z-10 bg-white text-black rounded-md p-2 shadow hover:bg-[#8DC63E] hover:text-white transition"
+        >
+          <FontAwesomeIcon icon={faArrowRight} />
+        </button>
+
+        {/* Dots */}
+        <div className="absolute bottom-10 left-0 right-0 flex justify-center space-x-2 mb-20">
+          {slides.map((_, index) => (
+            <button
+              key={index}
+              onClick={() => setCurrentSlide(index)}
+              className={`w-3 h-3 rounded-full transition ${
+                index === currentSlide ? "bg-white" : "bg-white bg-opacity-50"
+              }`}
+            />
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default HeroSlider;
+</file>
+
+<file path="src/Components/Homepage/Home.jsx">
+import React from "react";
+import HeroSlider from "./HeroSlider";
+import QuickAction from "./QuickAction";
+import SubInstitutes from "./SubInstitutes";
+import EventsNews from "./EventsNews.jsx";
+import Research from "./Research.jsx";
+import FacilityBooking from "./FacilityBooking.jsx";
+import OnlinePayments from "./OnlinePayments.jsx";
+import AwesomeStatsSection from "./AwesomeStatsSection.jsx";
+import Awads from "./Awads.jsx";
+
+export default function Home() {
+  return (
+    <div>
+      <HeroSlider />
+      <QuickAction />
+      <SubInstitutes />
+      <EventsNews />
+      <Research />
+      <FacilityBooking />
+      <OnlinePayments />
+      <Awads />
+      <AwesomeStatsSection />
+    </div>
+  );
+}
+</file>
+
+<file path="src/Components/Homepage/OnlinePayments.jsx">
+import React from "react";
+import paymentsImg from "../../assets/payments.png";
+
+const OnlinePayments = () => {
+  return (
+    <div className="flex items-center bg-[#A3D65C] min-h-[350px]  p-10 relative overflow-hidden px-10 md:px-16 mt-10">
+      {/* Decorative Circles */}
+      <div className="absolute left-0 top-0 w-2/3 h-full">
+        <svg width="100%" height="100%">
+          <circle cx="60%" cy="0" r="300" fill="#C6E6A6" fillOpacity="0.7" />
+          <circle cx="0" cy="100%" r="250" fill="#C6E6A6" fillOpacity="0.7" />
+        </svg>
+      </div>
+      {/* Left Content */}
+      <div className="flex-1 z-10">
+        <h1 className="text-white text-5xl font-semibold mb-2">Online Payments</h1>
+        <div className="w-24 h-1 bg-[#005919] mb-4"></div>
+        <h2 className="text-[#005919] text-xl font-semibold mb-2">
+          CIDA Online <span className="font-semibold">payment Gatway</span>
+        </h2>
+        <p className="text-black text-base mb-1">
+          Lorem Ipsum is simply dummy text of the printing and typesetting industry.<br />
+          Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, specimen book. It has survived not only five centuries,
+        </p>
+        <button className="mt-6 bg-[#005919] text-[#8DC63E] font-semibold text-lg px-10 py-3 rounded-full shadow hover:bg-[#005919] transition">
+          Pay Now
+        </button>
+      </div>
+      {/* Right Image */}
+      <div className="flex-1 flex justify-end z-10">
+        <img src={paymentsImg} alt="Online Payments" className="  w-[450px] h-[270px]" />
+      </div>
+    </div>
+  );
+};
+
+export default OnlinePayments;
+</file>
+
+<file path="src/Components/Homepage/QuickAction.jsx">
+import React from 'react';
+import Registrationimg from '../../assets/registration.png';
+import Appealimg from '../../assets/appeal.png';
+import Publicationimg from '../../assets/publication.png';
+import Epaymentimg from '../../assets/epayments.png';
+
+const QuickAction = () => {
+  const cards = [
+    {
+      title: 'Registration',
+      description: 'Ut enim ad minim veniam, quis nost exercitation ultamco laboris nisi ut aliquip ex commodo.',
+      image: Registrationimg
+    },
+    {
+      title: 'Publication',
+      description: 'Ut enim ad minim veniam, quis nost exercitation ultamco laboris nisi ut aliquip ex commodo.',
+      image: Publicationimg
+    },
+    {
+      title: 'Appeal & Info',
+      description: 'Ut enim ad minim veniam, quis nost exercitation ultamco laboris nisi ut aliquip ex commodo.',
+      image: Appealimg
+    },
+    {
+      title: 'E - Payments',
+      description: 'Ut enim ad minim veniam, quis nost exercitation ultamco laboris nisi ut aliquip ex commodo.',
+      image: Epaymentimg
+    },
+  ];
+
+  return (
+    <div className="max-w-auto mx-auto   py-2 px-10 md:px-16 ">
+      {/* Header Section */}
+      <div className="mb-12 text-center md:text-left">
+        <span className="text-2xl font-medium text-[#8DC63E] py-1">Explore Access</span>
+        <h2 className="text-3xl md:text-5xl font-bold text-[#818285] mt-2 mb-4">Quick Action</h2>
+        <p className="text-[#818285] text-lg max-w-3xl mx-auto md:mx-0">
+          Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since.
+        </p>
+      </div>
+
+      {/* Cards Grid */}
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {cards.map((card, index) => (
+          <div key={index} className="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-all duration-300 hover:-translate-y-1 flex">
+            {/* Image Section */}
+            <div className="w-1/3">
+              <img
+                src={card.image}
+                alt={card.title}
+                className="w-full h-full object-cover transition-transform duration-500 hover:scale-105 p-2 "
+              />
+            </div>
+
+            {/* Content Section */}
+            <div className="w-2/3 p-5 flex flex-col justify-between">
+              <div>
+                <h3 className="text-lg font-semibold text-gray-800 mb-2">{card.title}</h3>
+                <p className="text-gray-600 text-sm">{card.description}</p>
+              </div>
+              <button className="mt-4 text-white text-sm font-medium bg-[#8DC63E] rounded-full px-4 py-2 transition-colors duration-300 flex items-center justify-center group w-max">
+                See More
+                <svg xmlns="http://www.w3.org/2000/svg" className="h-3 w-3 ml-1 transform group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+export default QuickAction;
+</file>
+
+<file path="src/Components/Homepage/Research.jsx">
+import React from 'react';
+import Researchimg from '../../assets/research.png';
+import BgImg from '../../assets/image 15.png'; // <-- your background image
+
+function Research() {
+  return (
+    <div
+      className="py-10 px-10 md:px-16 bg-cover bg-center bg-no-repeat"
+      style={{ backgroundImage: `url(${BgImg})` }}
+    >
+      <div className="mx-auto bg-white bg-opacity-80 p-8 rounded-lg">
+        {/* Header Section */}
+        <div className="mb-12 text-center md:text-left">
+          <h4 className="text-[#8DC63E] font-bold mb-2 inline-block text-xl">
+            Explore Research
+          </h4>
+          <h1 className="text-5xl lg:text-6xl font-bold text-[#818285] mb-5 leading-tight">
+            Research
+             <span className="block w-16 h-1 bg-[#8DC63E] mt-2 rounded-full"></span>
+          </h1>
+          <p className="text-[#818285] text-lg max-w-3xl mx-auto md:mx-0">
+            Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries,
+          </p>
+        </div>
+
+        {/* Content Section: Image and Text/Buttons */}
+        <div className="flex flex-col md:flex-row items-center gap-12">
+
+          {/* Image Column */}
+          <div className="md:w-1/2 lg:w-5/12">
+            <img src={Researchimg} alt="Image" className="w-full h-auto" />
+          </div>
+
+          {/* Text and Buttons Column */}
+          <div className="md:w-1/2 lg:w-7/12">
+            <h2 className="text-4xl lg:text-4xl font-semibold text-gray-900 mb-6 leading-tight">
+              Since our machines are produced in compliance with the difficult conditions that can be operated 24/7, the possibility of malfunction are very low.
+            </h2>
+            <p className="text-[#818285] text-lg mb-8 leading-relaxed">
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since.
+            </p>
+            <div className="flex flex-wrap gap-4">
+              <button className="bg-[#8DC63E] text-white font-bold py-3 px-8 rounded-full transition duration-300 ease-in-out transform hover:scale-105">
+                View
+              </button>
+              <button className="border-2 border-[#8DC63E] text-[#8DC63E] font-bold py-3 px-8 rounded-full transition duration-300 ease-in-out transform hover:scale-105">
+                See More
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default Research;
+</file>
+
+<file path="src/Components/Homepage/slidesData.jsx">
+export const slides = [
+  {
+    image: "slide1.png",
+    title1: "The ",
+    titleend: "Smart",
+    title2: "Choice For",
+    titleend2: " Future",
+    subtitle: "Lorem Ipsum is simply dummy text of the printing and typesetting industry...",
+    buttonText1: "Get Start",
+    buttonText2: "Our rate",
+  },
+  {
+    image: "slide2.png",
+    title1: "Building ",
+    titleend: "Dreams",
+    title2: "Creating your ",
+    titleend2: " Futures",
+    subtitle: "Lorem Ipsum is simply dummy text of the printing and typesetting industry...",
+    buttonText1: "Get Start",
+    buttonText2: "Our rate",
+  },
+  {
+    image: "slide3.png",
+    title1: "Empowering ",
+    titleend: "your Ideas",
+    title2: "Inspiring ",
+    titleend2: " of Growth",
+    subtitle: "Lorem Ipsum is simply dummy text of the printing and typesetting industry...",
+    buttonText1: "Get Start",
+    buttonText2: "Our rate",
+  },
+];
+</file>
+
+<file path="src/Components/Homepage/SubInstitutes.jsx">
+import React from "react";
+import BackgroundImg from "../../assets/slide2.png";
+import wd1 from "../../assets/wd.png";
+import wd2 from "../../assets/research3.png";
+import wd3 from "../../assets/sd.png";
+
+// Import Poppins from Google Fonts in your index.html or via @import in CSS
+// Example using index.css:
+// @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+const SubInstitutes = () => {
+  const institutes = [
+    {
+      id: 1,
+      name: "CETRAC",
+      image: wd1,
+      description:
+        "Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard dummy text ever since the 1500s.",
+    },
+    {
+      id: 2,
+      name: "OTC",
+      image: wd2,
+      description:
+        "Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard dummy text ever since the 1500s.",
+    },
+    {
+      id: 3,
+      name: "CHPB",
+      image: wd3,
+      description:
+        "Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard dummy text ever since the 1500s.",
+    },
+  ];
+
+  return (
+    <div
+      className="relative overflow-hidden bg-cover bg-center min-h-screen py-16 font-poppins"
+      style={{ backgroundImage: `url(${BackgroundImg})` }}
+    >
+      {/* Dark Overlay */}
+      <div className="absolute inset-0 bg-black bg-opacity-40"></div>
+
+      <div className="container mx-auto px-4 relative z-10">
+        {/* Heading Section */}
+        <h1 className="text-8xl font-bold text-white mb-6">Sub Institutes</h1>
+
+        {/* Divider Line */}
+        <div className="w-full h-1 bg-[#8DC63E] mb-8 mt-[50px]"></div>
+
+        {/* Description Text */}
+        <p className="text-white max-w-4xl mb-8 leading-relaxed">
+          Lorem ipsum is simply dummy text of the printing and typesetting
+          industry. Lorem ipsum has been the industry's standard dummy text ever
+          since the 1500s, when an unknown printer took a galley of type and
+          scrambled it to make a type specimen book. It has survived not only
+          five centuries.
+        </p>
+
+        {/* Explore Button */}
+        <button className="bg-[#8DC63E] hover:bg-green-600 text-white font-semibold py-3 px-8 rounded-full transition duration-300 mb-12">
+          Explore Now
+        </button>
+
+        {/* Cards Section */}
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+          {institutes.map((inst) => (
+            <div
+              key={inst.id}
+              className="rounded-lg overflow-hidden shadow-lg relative border border-white"
+              style={{
+                backgroundImage: `url(${inst.image})`,
+                backgroundSize: "cover",
+                backgroundPosition: "center",
+                height: "480px",
+                transform: "translateX(100px)", // increased shift to the right
+              }}
+            >
+              {/* Black overlay */}
+              <div className="absolute inset-0 bg-black bg-opacity-40"></div>
+
+              {/* Content */}
+              <div className="p-6 relative z-10 text-white flex flex-col items-center justify-center h-full text-center">
+                <h3 className="text-4xl font-bold mb-2">{inst.name}</h3>
+                <p className="text-white text-sm mb-4">{inst.description}</p>
+                <button className="bg-[#8DC63E] hover:bg-green-600 text-white font-medium py-2 px-6 rounded-md transition duration-300">
+                  View
+                </button>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default SubInstitutes;
+</file>
+
+<file path="src/Components/IndustryInfo/DecorationSection.jsx">
+import React from "react";
+import Banner from "../BannerSection";
+import InfoCard from "./InfoCard";
+
+import image11 from "../../assets/Rectangle 1328.png";
+import image12 from "../../assets/7bffcd06615789814644df8d80da1e6f680da5a1.png";
+
+const DecorationSection = () => {
+  const cards = [
+    {
+      first_title: "Regulations & Standards",
+      second_title: "Industry Directories",
+      highlight: "Repository",
+      description:
+        "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex commodo. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex commodo.",
+      link: "#",
+      image: image12,
+    },
+    {
+      first_title: "Our",
+      second_title: "Industry Directories",
+      highlight: "& Resources",
+      description:
+        "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex commodo.",
+      link: "#",
+      image: image12,
+    },
+    {
+      first_title: "Reports & Statistical",
+      second_title: "Info",
+      highlight: "Report",
+      description:
+        "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex commodo.",
+      link: "#",
+      image: image12,
+    },
+  ];
+
+  return (
+    <div className="w-full pt-36">
+      <Banner
+        first_title="Our"
+        second_title="Industry Info"
+        highlight="Industry Info"
+        description="Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex commodo."
+        images={[image11]}
+        linkPath="/"
+        linkLabel="Home"
+      />
+
+      <section className="bg-gray-50 py-16 px-6 md:px-12">
+        <div className="max-w-6xl mx-auto text-center">
+          <p className="text-[#8DC63E] text-sm font-medium mb-2">Explore our Info</p>
+          <h1 className="text-3xl md:text-4xl font-semibold text-gray-800 mb-4">
+            Get CID info{" "}
+            <span className="relative text-[#8DC63E]">
+              Document
+              <span className="absolute left-0 -bottom-2 w-full h-[3px] bg-[#8DC63E]"></span>
+            </span>
+          </h1>
+          <p className="text-gray-600 max-w-3xl mx-auto leading-relaxed">
+            Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+          {cards.map((card, i) => (
+            <InfoCard key={i} {...card} />
+          ))}
+        </div>
+      </section>
+    </div>
+  );
+};
+
+export default DecorationSection;
+</file>
+
+<file path="src/Components/IndustryInfo/InfoCard.jsx">
+import React from "react";
+
+const InfoCard = ({ title, highlight, description, link, image }) => {
+  return (
+    <div className="rounded-xl shadow-lg overflow-hidden group transition-transform transform hover:-translate-y-2 w-full">
+      <div className="relative w-full aspect-[4/3] md:aspect-[3/2]">
+        <img src={image} alt={title} className="w-full h-full object-cover" />
+        <div className="absolute inset-0 bg-black/60"></div>
+        <div className="absolute inset-0 p-6 text-white flex flex-col justify-between">
+          <div>
+            <h2 className="text-[28px] font-semibold mb-3 leading-snug">
+              {title} <span className="text-[#8DC63E]">{highlight}</span>
+            </h2>
+            <p className="text-[16px] opacity-90 leading-relaxed mb-4">{description}</p>
+          </div>
+          <div className="text-center">
+            <a
+              href={link}
+              aria-label={`Read more about ${title}`}
+              className="inline-block bg-[#8DC63E] text-white w-[200px] px-5 py-2 rounded-full text-sm font-medium hover:bg-green-600 transition-colors"
+            >
+              See More ➔
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default InfoCard;
+</file>
+
+<file path="src/Components/Regularityinfo/RegularityInfo.jsx">
+import React from "react";
+import BannerSection from "../BannerSection";
+import SectionCard from "./SectionCard";
+
+import image1 from "../../assets/Group 6844.png";
+import image2 from "../../assets/ww.png";
+import image3 from "../../assets/Group 6846.png";
+import image4 from "../../assets/Group 6845.png";
+import image5 from "../../assets/Group 6848.png";
+
+const RegularityInfo = () => {
+  const sections = [
+    {
+      subtitle: "Explore Acts & Regulations",
+      title: "Acts & Regulations",
+      description:
+        "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since.",
+      buttonText: "Learn More",
+      imageUrl: image1,
+    },
+    {
+      subtitle: "Stay Updated",
+      title: "Circulars & Notifications",
+      description:
+        "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since.",
+      buttonText: "View Details",
+      imageUrl: image2,
+      reverse: true,
+    },
+    {
+      subtitle: "Explore Acts & Regulations",
+      title: "Acts & Regulations",
+      description:
+        "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since.",
+      buttonText: "Learn More",
+      imageUrl: image3,
+    },
+    {
+      subtitle: "Stay Updated",
+      title: "Circulars & Notifications",
+      description:
+        "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since.",
+      buttonText: "View Details",
+      imageUrl: image4,
+      reverse: true,
+    },
+    {
+      subtitle: "Explore Acts & Regulations",
+      title: "Acts & Regulations",
+      description:
+        "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since.",
+      buttonText: "Learn More",
+      imageUrl: image5,
+    },
+  ];
+
+  return (
+    <div className="bg-white w-full pt-36">
+      {/* Banner */}
+      <div className="relative w-full h-[300px]">
+        <BannerSection
+          first_title="Our"
+          second_title="Regularity Info"
+          images={[image1, image2]}
+          highlight="Regularity Info"
+          description="Ut enim ad minim veniam, quis nostr exercitation ullamco laboris nisi ut aliquip ex commodo."
+        />
+      </div>
+
+      {/* Sections */}
+      <div className="container mx-auto py-16 max-w-6xl">
+        {sections.map((section, i) => (
+          <SectionCard key={i} {...section} />
+        ))}
+      </div>
+    </div>
+  );
+};
+
+export default RegularityInfo;
+</file>
+
+<file path="src/Components/Regularityinfo/SectionCard.jsx">
+import React from "react";
+
+const SectionCard = ({ subtitle, title, description, buttonText, imageUrl, reverse = false }) => {
+  return (
+    <div className={`flex flex-col md:flex-row items-start justify-between gap-10 mb-[150px] ${reverse ? "md:flex-row-reverse" : ""}`}>
+      {/* Text Section */}
+      <div className="md:w-1/2">
+        <p className="text-[#8DC63E] font-medium text-sm">{subtitle}</p>
+        <h2 className="text-3xl font-bold text-[#818285] mb-3">{title}</h2>
+        <div className="w-16 h-1 bg-[#8DC63E] rounded mb-4"></div>
+        <p className="text-[#818285] leading-relaxed mb-6">{description}</p>
+        <button className="bg-[#8DC63E] hover:bg-[#8DC63E] text-white px-6 py-3 rounded-full text-sm font-medium transition-transform transform hover:scale-105">
+          {buttonText}
+        </button>
+      </div>
+
+      {/* Image Section */}
+      <div className="md:w-1/2 flex justify-center">
+        <div className="overflow-hidden">
+          <img src={imageUrl} alt={title} className="w-full h-auto object-cover" />
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default SectionCard;
+</file>
+
+<file path="src/Components/Services/CardGrid.jsx">
+import React from "react";
+
+const CardGrid = ({ data }) => (
+  <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-4">
+    {data.map((item) => (
+      <div
+        key={item.id}
+        className="bg-white rounded-2xl overflow-hidden shadow border border-gray-200 hover:scale-105 transition-transform duration-200"
+      >
+        <img
+          src={item.image}
+          alt={item.title}
+          className="w-full h-48 object-cover p-2 rounded-2xl"
+        />
+        <div className="p-4">
+          <h3 className="font-medium text-gray-900">{item.title}</h3>
+          <p className="text-sm text-gray-600 mt-1">{item.description}</p>
+          <div className="mt-4">
+            <button className="inline-flex items-center px-3 py-1 bg-[#8DC63E] text-white text-sm font-medium rounded-full hover:bg-green-600">
+              See More ➔
+            </button>
+          </div>
+        </div>
+      </div>
+    ))}
+  </div>
+);
+
+export default CardGrid;
+</file>
+
+<file path="src/Components/Services/CertificateSearch.jsx">
+import React, { useState } from "react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faMagnifyingGlass } from "@fortawesome/free-solid-svg-icons";
+import image11 from "../../assets/image20.png";
+
+const CertificateSearch = () => {
+  const [certificateID, setCertificateID] = useState("");
+  const [searchResult, setSearchResult] = useState(null);
+
+  const handleCertificateSearch = () => {
+    if (!certificateID) {
+      alert("Please enter Certificate ID");
+      return;
+    }
+    // Dummy search logic (replace with API call)
+    setSearchResult({
+      id: certificateID,
+      name: "John Doe",
+      status: "Approved",
+      issuedDate: "2025-09-01",
+    });
+  };
+
+  return (
+    <div className="max-w-6xl mx-auto px-4 py-8">
+      <div className="border border-[#8DC63E] rounded-lg p-6 mb-8">
+        <h2 className="text-[#8DC63E] text-center mb-2">Explore Your Certificates</h2>
+        <h1 className="text-4xl text-gray-600 text-center mb-4">Technical Auditing Request System</h1>
+        <p className="text-gray-600 text-sm mb-6 leading-relaxed text-center">
+          Enter your certificate ID to track its status.
+        </p>
+
+        <div className="flex justify-center mb-4">
+          <div className="relative w-full max-w-md">
+            <input
+              type="text"
+              placeholder="Enter Certificate ID"
+              value={certificateID}
+              onChange={(e) => setCertificateID(e.target.value)}
+              className="w-full px-4 py-2 rounded-full border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#8DC63E]"
+            />
+            <button
+              onClick={handleCertificateSearch}
+              className="absolute right-0 top-0 h-full bg-[#8DC63E] text-white px-4 rounded-r-full"
+            >
+              <FontAwesomeIcon icon={faMagnifyingGlass} />
+            </button>
+          </div>
+        </div>
+
+        <div className="flex justify-center">
+          <button
+            onClick={handleCertificateSearch}
+            className="px-8 py-2 border border-[#8DC63E] text-[#8DC63E] rounded-full hover:bg-green-50 transition duration-200"
+          >
+            Track
+          </button>
+        </div>
+
+        {/* Search Result */}
+        {searchResult && (
+          <div className="mt-6 bg-green-50 p-4 rounded-lg text-center border border-green-200">
+            <p className="text-green-800 font-medium">Certificate ID: {searchResult.id}</p>
+            <p>Name: {searchResult.name}</p>
+            <p>Status: {searchResult.status}</p>
+            <p>Issued Date: {searchResult.issuedDate}</p>
+          </div>
+        )}
+      </div>
+
+      <div className="flex justify-center mt-10">
+        <img src={image11} alt="Certificate illustration" className="max-w-full h-[300px]" />
+      </div>
+    </div>
+  );
+};
+
+export default CertificateSearch;
+</file>
+
+<file path="src/Components/Services/FilterBar.jsx">
+import React from "react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faMagnifyingGlass, faChevronDown } from "@fortawesome/free-solid-svg-icons";
+
+const FilterBar = () => (
+  <div className="flex flex-wrap gap-3 my-4">
+    {[1, 2, 3].map((i) => (
+      <div className="relative" key={i}>
+        <select className="appearance-none bg-[#D9D9D9] text-[#9F9F9F] py-2 px-6 pr-8 rounded-full focus:outline-none focus:ring-2 focus:ring-[#8DC63E]">
+          <option>Select Filter</option>
+          <option>Option 1</option>
+          <option>Option 2</option>
+          <option>Option 3</option>
+        </select>
+        <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-[#818285]">
+          <FontAwesomeIcon icon={faChevronDown} />
+        </div>
+      </div>
+    ))}
+    <div className="relative flex-grow">
+      <input
+        type="text"
+        placeholder="Search your things"
+        className="w-full bg-gray-200 text-gray-700 py-2 px-4 pr-10 rounded-full focus:outline-none focus:ring-2 focus:ring-[#8DC63E]"
+      />
+      <button className="absolute right-0 top-0 h-full bg-[#8DC63E] text-white px-4 rounded-full">
+        <FontAwesomeIcon icon={faMagnifyingGlass} />
+      </button>
+    </div>
+  </div>
+);
+
+export default FilterBar;
+</file>
+
+<file path="src/Components/Services/Pagination.jsx">
+import React from "react";
+
+const Pagination = ({ currentPage, totalPages, onPageChange }) => (
+  <div className="flex justify-center mt-8 space-x-2">
+    <button
+      onClick={() => onPageChange(currentPage - 1)}
+      className="w-8 h-8 flex items-center justify-center rounded-full bg-gray-200 text-gray-600 hover:bg-gray-300"
+      disabled={currentPage === 1}
+    >
+      &lt;
+    </button>
+    {[...Array(totalPages)].map((_, i) => (
+      <button
+        key={i}
+        onClick={() => onPageChange(i + 1)}
+        className={`w-8 h-8 flex items-center justify-center rounded-full ${
+          currentPage === i + 1
+            ? "bg-[#8DC63E] text-white"
+            : "bg-gray-200 text-gray-600 hover:bg-gray-300"
+        }`}
+      >
+        {i + 1}
+      </button>
+    ))}
+    <button
+      onClick={() => onPageChange(currentPage + 1)}
+      className="w-8 h-8 flex items-center justify-center rounded-full bg-gray-200 text-gray-600 hover:bg-gray-300"
+      disabled={currentPage === totalPages}
+    >
+      &gt;
+    </button>
+  </div>
+);
+
+export default Pagination;
+</file>
+
+<file path="src/Components/Services/Tabs.jsx">
+import React from "react";
+
+const Tabs = ({ tabs, activeTab, onChange }) => (
+  <div className="flex border-b border-[#8DC63E] mb-6">
+    {tabs.map((tab) => (
+      <button
+        key={tab.id}
+        onClick={() => onChange(tab.id)}
+        className={`px-4 py-2 text-sm font-medium rounded-t-md transition-colors duration-200 ${
+          activeTab === tab.id
+            ? "text-[#8DC63E] bg-[#F0F9F0]"
+            : "text-gray-400 hover:text-gray-600"
+        }`}
+      >
+        {tab.label}
+      </button>
+    ))}
+  </div>
+);
+
+export default Tabs;
+</file>
+
+<file path="src/Components/Support/ContactSection.jsx">
+import React from "react";
+import { FaPhoneAlt, FaFax, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
+
+const ContactSection = () => {
+  return (
+    <section className="bg-white py-16">
+      <div className="max-w-6xl mx-auto flex flex-col md:flex-row gap-10 px-4">
+        {/* Contact Info */}
+        <div className="md:w-1/2">
+          <h3 className="text-[#8DC63E] font-semibold text-lg">Explore F&Q</h3>
+          <h2 className="text-3xl font-bold text-gray-700 mt-2 mb-6">
+            Contact Us Now
+          </h2>
+
+          <div className="space-y-5 text-[#666]">
+            <div className="flex items-center gap-4">
+              <FaPhoneAlt className="text-[#8DC63E]" />
+              <span>Tel : 94-11-2699801 (Hot Line)</span>
+            </div>
+            <div className="flex items-center gap-4">
+              <FaFax className="text-[#8DC63E]" />
+              <span>Fax : 94-11-2699738</span>
+            </div>
+            <div className="flex items-center gap-4">
+              <FaEnvelope className="text-[#8DC63E]" />
+              <span>E-mail : info@cida.gov.lk</span>
+            </div>
+            <div className="flex items-start gap-4">
+              <FaMapMarkerAlt className="text-[#8DC63E] mt-1" />
+              <span>"Savsiripaya" 123, Wijerama Mawatha, Colombo 07, Sri Lanka.</span>
+            </div>
+          </div>
+        </div>
+
+        {/* Contact Form */}
+        <div className="md:w-1/2 bg-[#8DC63E] p-6 rounded-md text-white">
+          <form className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label className="font-semibold">Your Name *</label>
+              <input type="text" className="w-full p-2 rounded text-black" required />
+            </div>
+            <div>
+              <label className="font-semibold">Your Email *</label>
+              <input type="email" className="w-full p-2 rounded text-black" required />
+            </div>
+            <div>
+              <label className="font-semibold">Subject *</label>
+              <input type="text" className="w-full p-2 rounded text-black" required />
+            </div>
+            <div>
+              <label className="font-semibold">Message type *</label>
+              <input type="text" className="w-full p-2 rounded text-black" required />
+            </div>
+            <div className="col-span-1 md:col-span-2">
+              <label className="font-semibold">Your Question *</label>
+              <textarea rows="4" className="w-full p-2 rounded text-black" required></textarea>
+            </div>
+            <div className="col-span-1 md:col-span-2 text-right">
+              <button
+                type="submit"
+                className="bg-white text-[#8DC63E] px-6 py-2 rounded-full font-semibold"
+              >
+                Ask Question
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default ContactSection;
+</file>
+
+<file path="src/Components/Support/FAQSection.jsx">
+import React, { useState } from "react";
+
+const FAQSection = () => {
+  const [openIndex, setOpenIndex] = useState(0);
+
+  const faqData = [
+    { question: "1. Lorem Ipsum is simply dummy text?", answer: "Lorem Ipsum is simply dummy text..." },
+    { question: "2. Lorem Ipsum is simply dummy text?", answer: "Lorem Ipsum is simply dummy text..." },
+    { question: "3. Lorem Ipsum is simply dummy text?", answer: "Lorem Ipsum is simply dummy text..." },
+    { question: "4. Lorem Ipsum is simply dummy text?", answer: "Lorem Ipsum is simply dummy text..." },
+    { question: "5. Lorem Ipsum is simply dummy text?", answer: "Lorem Ipsum is simply dummy text..." },
+  ];
+
+  return (
+    <section className="max-w-5xl mx-auto py-16 px-4">
+      <div className="text-center mb-10">
+        <h3 className="text-[#8DC63E] font-semibold text-lg">Explore FAQs</h3>
+        <h2 className="text-3xl md:text-4xl font-bold text-gray-700 mt-2">
+          Do you have Question
+        </h2>
+        <p className="text-gray-500 mt-4">
+          Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+        </p>
+      </div>
+
+      {faqData.map((item, index) => (
+        <div key={index} className="mb-2">
+          <button
+            className={`w-full text-left p-4 font-medium transition-all ${
+              openIndex === index ? "bg-[#8DC63E] text-white" : "bg-gray-300"
+            }`}
+            onClick={() => setOpenIndex(openIndex === index ? -1 : index)}
+          >
+            {item.question}
+          </button>
+          {openIndex === index && (
+            <div className="bg-white p-4 text-gray-600 border border-gray-200">
+              {item.answer}
+            </div>
+          )}
+        </div>
+      ))}
+    </section>
+  );
+};
+
+export default FAQSection;
+</file>
+
+<file path="src/Components/Support/Support.jsx">
+import React from "react";
+import BannerSection from "../BannerSection";
+import bannerImg from "../../assets/bannercover1.png";
+import FAQSection from "../../Components/Support/FAQSection";
+import ContactSection from "../../Components/Support/ContactSection";
+
+const Support = () => {
+  return (
+    <div className="w-full pt-36">
+      {/* Banner */}
+      <div className="relative w-full h-[300px]">
+        <BannerSection
+          first_title="Support"
+          second_title="Us"
+          highlight="Support"
+          images={[bannerImg]}
+          description="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s..."
+        />
+      </div>
+
+      {/* FAQ */}
+      <FAQSection />
+
+      {/* Contact */}
+      <ContactSection />
+
+      {/* Map */}
+      <section className="w-full h-[300px]">
+        <iframe
+          className="w-full h-full"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63378.28460998375!2d79.82190000278212!3d6.873489439976407!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae2597842209b01%3A0x73752e8276291b77!2sConstruction%20Industry%20Development%20Authority!5e0!3m2!1sen!2slk!4v1758962691935!5m2!1sen!2slk"
+          allowFullScreen
+          loading="lazy"
+          title="CIDA Map"
+          referrerPolicy="no-referrer-when-downgrade"
+        />
+      </section>
+    </div>
+  );
+};
+
+export default Support;
+</file>
+
+<file path="src/Components/TrainingandCertification/CertificationTracking.jsx">
+import React from "react";
+import { HiMagnifyingGlass } from "react-icons/hi2";
+import image11 from "../../assets/image20.png";
+
+const CertificationTracking = () => {
+  return (
+    <div className="max-w-6xl mx-auto px-4 py-8">
+      <div className="border border-[#8DC63E] rounded-lg p-6 mb-8">
+        <h2 className="text-[#8DC63E] text-center mb-2">Explore Your Certificates</h2>
+        <h1 className="text-4xl text-gray-600 text-center mb-4">Search Your Certification</h1>
+        <p className="text-gray-600 text-sm mb-6 leading-relaxed">
+          Enter your certificate ID or registration number to track the status of your certifications in real time.
+        </p>
+        <div className="flex justify-center mb-4">
+          <div className="relative w-full max-w-md">
+            <input
+              type="text"
+              placeholder="Enter Certificate ID"
+              className="w-full px-4 py-2 rounded-full border border-gray-300 focus:outline-none"
+            />
+            <button className="absolute right-0 top-0 h-full bg-[#8DC63E] text-white px-4 rounded-r-full flex items-center justify-center">
+              <HiMagnifyingGlass size={20} />
+            </button>
+          </div>
+        </div>
+        <div className="flex justify-center">
+          <button className="px-8 py-2 border border-[#8DC63E] text-[#8DC63E] rounded-full hover:bg-green-50 transition duration-200">
+            Track
+          </button>
+        </div>
+      </div>
+      <div className="flex justify-center mt-10">
+        <img
+          src={image11}
+          alt="Certificate search illustration"
+          className="max-w-full h-[300px]"
+        />
+      </div>
+    </div>
+  );
+};
+
+export default CertificationTracking;
+</file>
+
+<file path="src/Components/TrainingandCertification/TrainingandCertification.jsx">
+import React, { useState } from "react";
+import BannerSection from "../BannerSection.jsx";
+import TrainingTab from "../../Components/TrainingandCertification/TrainingTab";
+import CertificationTracking from "../../Components/TrainingandCertification/CertificationTracking";
+import Research1 from "../../assets/research1.png";
+
+const images = [Research1, Research1, Research1];
+
+function TrainingandCertification() {
+  const [activeTab, setActiveTab] = useState("training");
+
+  return (
+    <div className="w-full pt-36">
+      <BannerSection
+        first_title="Our"
+        second_title="Training & Certifications  "
+        images={images}
+        description="Ut enim ad minim veniam, quis nostr exercitation ullamco laboris nisi ut aliquip ex commodo."
+        highlight="Training & Certifications"
+      />
+
+      {/* Tabs */}
+      <div className="max-w-7xl mx-auto px-4 py-8">
+        <div className="flex border-b border-[#8DC63E] mb-4">
+          {[
+            { id: "training", label: "Training Programs" },
+            { id: "cert", label: "Certification Tracking" },
+          ].map((tab) => (
+            <button
+              key={tab.id}
+              className={`px-4 py-2 text-sm font-medium rounded-t-md transition-colors duration-200 ${
+                activeTab === tab.id ? "text-[#8DC63E] bg-[#F0F9F0]" : "text-gray-400 hover:text-gray-600"
+              }`}
+              onClick={() => setActiveTab(tab.id)}
+            >
+              {tab.label}
+            </button>
+          ))}
+        </div>
+
+        {/* Tab Content */}
+        {activeTab === "training" && <TrainingTab />}
+        {activeTab === "cert" && <CertificationTracking />}
+      </div>
+    </div>
+  );
+}
+
+export default TrainingandCertification;
+</file>
+
+<file path="src/Components/TrainingandCertification/TrainingCard.jsx">
+import React from "react";
+
+const TrainingCard = ({ title, description, image }) => {
+  return (
+    <div className="bg-white rounded-2xl overflow-hidden shadow border border-gray-200">
+      <img
+        src={image}
+        alt={title}
+        className="w-full h-48 object-cover p-2 rounded-2xl"
+      />
+      <div className="p-4">
+        <h3 className="font-medium text-gray-900">{title}</h3>
+        <p className="text-sm text-gray-600 mt-1">{description}</p>
+        <div className="mt-4">
+          <button className="inline-flex items-center px-3 py-1 bg-[#8DC63E] text-white text-sm font-medium rounded-full hover:bg-green-600">
+            See More ➔
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default TrainingCard;
+</file>
+
+<file path="src/Components/TrainingandCertification/TrainingTab.jsx">
+import React, { useState } from "react";
+import TrainingCard from "./TrainingCard";
+import { HiMagnifyingGlass } from "react-icons/hi2";
+import Research1 from "../../assets/Research1.png";
+
+const ITEMS_PER_PAGE = 6;
+const images = [Research1, Research1, Research1];
+
+const TrainingTab = () => {
+  const [currentPage, setCurrentPage] = useState(1);
+
+  const trainingData = Array.from({ length: 25 }, (_, i) => ({
+    id: i + 1,
+    title: "Machine Repairing",
+    description: "Ut enim ad minim veniam, quis nostr exercitation ullamco laboris nisi ut aliquip ex commodo.",
+    image: images[i % images.length],
+  }));
+
+  const totalPages = Math.ceil(trainingData.length / ITEMS_PER_PAGE);
+  const currentData = trainingData.slice((currentPage - 1) * ITEMS_PER_PAGE, currentPage * ITEMS_PER_PAGE);
+
+  return (
+    <>
+      {/* Filter + Search */}
+      <div className="flex flex-wrap gap-3 my-4">
+        {[1, 2, 3].map((i) => (
+          <div className="relative" key={i}>
+            <select className="appearance-none bg-[#D9D9D9] text-[#9F9F9F] py-2 px-4 pr-8 rounded-full focus:outline-none focus:ring-2 focus:ring-green-500">
+              <option>Select Filter</option>
+              <option>Option 1</option>
+              <option>Option 2</option>
+              <option>Option 3</option>
+            </select>
+            <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-gray-700">▼</div>
+          </div>
+        ))}
+        <div className="relative flex-grow">
+          <input
+            type="text"
+            placeholder="Search your things"
+            className="w-full bg-gray-200 text-gray-700 py-2 px-4 pr-10 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500"
+          />
+          <button className="absolute right-0 top-0 h-full bg-[#8DC63E] text-white px-4 rounded-r-full flex items-center justify-center">
+            <HiMagnifyingGlass size={20} />
+          </button>
+        </div>
+      </div>
+
+      {/* Courses Grid */}
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-4">
+        {currentData.map((course) => (
+          <TrainingCard key={course.id} {...course} />
+        ))}
+      </div>
+
+      {/* Pagination */}
+      <div className="flex justify-center mt-8 space-x-2">
+        <button
+          onClick={() => setCurrentPage((prev) => Math.max(prev - 1, 1))}
+          disabled={currentPage === 1}
+          className="w-8 h-8 flex items-center justify-center rounded-full bg-gray-200 text-gray-600 hover:bg-gray-300 disabled:opacity-50"
+        >
+          &lt;
+        </button>
+        {Array.from({ length: totalPages }, (_, i) => (
+          <button
+            key={i}
+            onClick={() => setCurrentPage(i + 1)}
+            className={`w-8 h-8 flex items-center justify-center rounded-full ${currentPage === i + 1 ? "bg-[#8DC63E] text-white" : "bg-gray-200 text-gray-600 hover:bg-gray-300"}`}
+          >
+            {i + 1}
+          </button>
+        ))}
+        <button
+          onClick={() => setCurrentPage((prev) => Math.min(prev + 1, totalPages))}
+          disabled={currentPage === totalPages}
+          className="w-8 h-8 flex items-center justify-center rounded-full bg-gray-200 text-gray-600 hover:bg-gray-300 disabled:opacity-50"
+        >
+          &gt;
+        </button>
+      </div>
+    </>
+  );
+};
+
+export default TrainingTab;
+</file>
+
+<file path="src/Components/AboutUs.jsx">
+import React, { useState } from "react";
+import Section from "../Components/Aboutus/Section.jsx";
+import AwardCard from "../Components/Aboutus/AwardCard";
+import AwardsCarousel from "../Components/Aboutus/AwardsCarousel";
+import BannerSection from "../Components/BannerSection.jsx";
+import Aboutpic from "../assets/about.png";
+import image6 from "../assets/Group 6892.png";
+import image7 from "../assets/ssad.png";
+import image8 from "../assets/Group 6902.png";
+import image11 from "../assets/Group 6902 (4).png";
+
+const AboutUs = () => {
+  const [activeTab, setActiveTab] = useState("overview");
+
+  const awards = [
+    "https://picsum.photos/seed/award1/300/200.jpg",
+    "https://picsum.photos/seed/award2/300/200.jpg",
+    "https://picsum.photos/seed/award3/300/200.jpg",
+    "https://picsum.photos/seed/award4/300/200.jpg",
+    "https://picsum.photos/seed/award5/300/200.jpg",
+    "https://picsum.photos/seed/award6/300/200.jpg",
+    "https://picsum.photos/seed/award7/300/200.jpg",
+    "https://picsum.photos/seed/award8/300/200.jpg",
+  ];
+
+  return (
+    <div className="w-full pt-36">
+      <BannerSection
+        first_title="About"
+        second_title="Us"
+        images={[image7, image6]}
+        description="Ut enim ad minim veniam, quis nostr exercitation ullamco laboris nisi ut aliquip ex commodo."
+        highlight="About"
+      />
+
+      <div className="w-full mx-auto py-16 md:px-16">
+        <div className="container mx-auto">
+          {/* Tabs */}
+          <div className="w-full border-b border-[#8DC63E] flex">
+            {["overview", "awards"].map((tab) => (
+              <button
+                key={tab}
+                className={`px-4 py-2 font-medium ${
+                  activeTab === tab
+                    ? "text-[#8DC63E] border-b-2 border-[#8DC63E]"
+                    : "text-[#818285] hover:text-gray-900"
+                }`}
+                onClick={() => setActiveTab(tab)}
+              >
+                {tab === "overview" ? "Overview" : "Awards and Recognition"}
+              </button>
+            ))}
+          </div>
+
+          {activeTab === "overview" && (
+            <div className="mt-8 container mx-auto px-4">
+              <Section title="Overview" description="Lorem Ipsum is simply dummy text of the printing and typesetting industry." image={image8} />
+              <Section title="Vision & Mission" description="Lorem Ipsum is simply dummy text of the printing and typesetting industry." image={image11} reverse />
+              <Section title="History" description="Lorem Ipsum is simply dummy text of the printing and typesetting industry." image={image8} />
+              <Section title="Organizational Structure" description="Lorem Ipsum is simply dummy text of the printing and typesetting industry." image={image11} reverse />
+              <Section title="District Coordinators" description="Lorem Ipsum is simply dummy text of the printing and typesetting industry." image={image8} />
+              <Section title="Executive Directors" description="Lorem Ipsum is simply dummy text of the printing and typesetting industry." image={image11} reverse />
+            </div>
+          )}
+
+          {activeTab === "awards" && (
+            <div className="mt-8 container mx-auto px-4">
+              {/* Award Cards */}
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-10 mt-10">
+                {[...Array(9)].map((_, i) => (
+                  <AwardCard key={i} image={Aboutpic} />
+                ))}
+              </div>
+
+              <AwardsCarousel awards={awards} />
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default AboutUs;
+</file>
+
+<file path="src/Components/BannerSection.jsx">
+import React, { useState, useEffect } from "react";
+import { Link } from "react-router-dom";
+
+const Banner = ({ 
+  first_title, 
+  second_title,
+  highlight, 
+  description, 
+  images = [],  // Accept array of images
+  linkPath = "/", 
+  linkLabel = "Home", 
+  interval = 3000 // autoplay delay (ms)
+}) => {
+  const [currentIndex, setCurrentIndex] = useState(0);
+
+  // Auto change images
+  useEffect(() => {
+    if (images.length > 1) {
+      const timer = setInterval(() => {
+        setCurrentIndex((prev) => (prev + 1) % images.length);
+      }, interval);
+      return () => clearInterval(timer);
+    }
+  }, [images, interval]);
+
+  return (
+    <div className="relative w-full h-[300px] overflow-hidden">
+      {/* Background Images */}
+      {images.map((img, index) => (
+        <img
+          key={index}
+          src={img}
+          alt={`${first_title}-${index}`}
+          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ${
+            index === currentIndex ? "opacity-100" : "opacity-0"
+          }`}
+        />
+      ))}
+
+      {/* Overlay */}
+      <div className="absolute inset-0 bg-black/50"></div>
+
+      {/* Content */}
+      <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-4 text-white">
+        <h1 className="text-5xl font-bold relative -top-[20px]">
+          {first_title}{" "}
+          <span className="text-[#8DC63E]">{second_title}</span>
+        </h1>
+
+        <p className="mt-4 text-lg w-full md:w-3/4 lg:w-2/3">
+          {description}
+        </p>
+
+        {/* Link Button */}
+        <div className="absolute bottom-12 left-1/2 -translate-x-1/2">
+          <Link
+            to={linkPath}
+            className="px-6 py-2   rounded font-bold text-white transition"
+          >
+            {linkLabel} &gt; <span className="text-[#8DC63E]">{highlight}</span>
+          </Link>
+        </div>
+      </div>
+
+      {/* Dots navigation */}
+      {images.length > 1 && (
+        <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2">
+          {images.map((_, i) => (
+            <button
+              key={i}
+              onClick={() => setCurrentIndex(i)}
+              className={`w-3 h-3 rounded-full appearance-none border-0 outline-none transition ${
+                currentIndex === i ? "bg-[#8DC63E]" : "bg-gray-400"
+              }`}
+            />
+          ))}
+        </div>
+      )}
+    </div>
+  );
+};
+
+export default Banner;
+</file>
+
+<file path="src/Components/Footer.jsx">
+import React from 'react';
+import { FaFacebookF, FaGooglePlusG, FaTwitter, FaLinkedinIn,FaDribbble, FaPinterest } from "react-icons/fa";
+
+const Footer = () => {
+  return (
+    <footer className="bg-[#1A1A1A] text-white pt-5  ">
+      <div className=" mx-auto px-10 md:px-16">
+        <div className="flex flex-col md:flex-row justify-between">
+          {/* About Us Section */}
+          <div className="w-full md:w-1/3 mb-8 md:mb-0 pr-4">
+            <h3 className="text-2xl font-bold mb-4 relative">
+              <span className="absolute left-0 bottom-0 w-12 h-0.5 bg-[#8DC63E]"></span>
+              About Us
+            </h3>
+            <p className="text-gray-400">
+              Lorem ipsum is simply dummy text of the printing and typesetting industry.
+              Lorem ipsum has been the industry's standard dummy text ever since the 1500s,
+              when an unknown printer took a galley of type and scrambled it to make a type
+              specimen book. It has survived not only five centuries.
+            </p>
+          </div>
+
+          {/* Company Links Section */}
+          <div className="w-full md:w-1/3 mb-8 md:mb-0 px-10">
+            <h3 className="text-2xl font-bold mb-4 relative">
+              <span className="absolute left-0 bottom-0 w-12 h-0.5 bg-[#8DC63E]"></span>
+              Company Links
+            </h3>
+            <ul className="space-y-2">
+              <li><a href="#" className="text-gray-400 hover:text-white transition duration-300">Construction Industry Development Authority</a></li>
+              <li><a href="#" className="text-gray-400 hover:text-white transition duration-300">National construction Association</a></li>
+              <li><a href="#" className="text-gray-400 hover:text-white transition duration-300">Construction Development Authority</a></li>
+              <li><a href="#" className="text-gray-400 hover:text-white transition duration-300">Construction Industry Development Authority</a></li>
+            </ul>
+          </div>
+
+          {/* Contact Info Section */}
+          <div className="w-full md:w-1/3 pl-4">
+            <h3 className="text-2xl font-bold mb-4 relative">
+              <span className="absolute left-0 bottom-0 w-12 h-0.5 bg-[#8DC63E] mt-4"></span>
+              Contact INFO
+            </h3>
+            <address className="text-gray-400 not-italic">
+              <p>Construction Industry Development Authority</p>
+              <p>Savsiriaya, 123,</p>
+              <p>Wijerama Mawatha,</p>
+              <p>Colombo 07,</p>
+              <p>Sri Lanka.</p>
+              <p className="mt-2">+94-11-2899801</p>
+              <p>+94-11-2699738</p>
+              <p className="mt-2">info@cida.gov.lk</p>
+            </address>
+      <div className="flex space-x-3 mt-4">
+      <a
+        href="#"
+        className="w-10 h-10 flex items-center justify-center rounded-md bg-gray-800 text-gray-400 hover:bg-gray-700 hover:text-white transition duration-300"
+      >
+        <FaTwitter />
+      </a>
+      <a
+        href="#"
+        className="w-10 h-10 flex items-center justify-center rounded-md bg-gray-800 text-gray-400 hover:bg-gray-700 hover:text-white transition duration-300"
+      >
+        <FaFacebookF />
+      </a>
+      <a
+        href="#"
+        className="w-10 h-10 flex items-center justify-center rounded-md bg-gray-800 text-gray-400 hover:bg-gray-700 hover:text-white transition duration-300"
+      >
+        <FaGooglePlusG />
+      </a>
+      <a
+        href="#"
+        className="w-10 h-10 flex items-center justify-center rounded-md bg-gray-800 text-gray-400 hover:bg-gray-700 hover:text-white transition duration-300"
+      >
+        <FaPinterest />
+      </a>
+      <a
+        href="#"
+        className="w-10 h-10 flex items-center justify-center rounded-md bg-gray-800 text-gray-400 hover:bg-gray-700 hover:text-white transition duration-300"
+      >
+        <FaDribbble />
+      </a>
+    </div>
+          </div>
+        </div>
+
+        {/* Copyright Section */}
+        
+      </div>
+      <div className='w-full '>
+        <div className="border-t border-gray-800 mt-12 py-8  flex flex-col md:flex-row justify-between items-center bg-[#101010] px-10 md:px-16 ">
+          <p className="text-gray-400 ">Copy Right @ CIDA</p>
+          <p className="text-gray-400">CIDA IT Internship Team</p>
+        </div>
+        </div>
+    </footer>
+  );
+};
+
+export default Footer;
+</file>
+
+<file path="src/Components/Header.jsx">
+import React, { useState } from "react";
+import { Phone, Mail, Clock, Menu, X } from "lucide-react";
+import { Link, useLocation } from "react-router-dom";
+import GovernmentLogo from "../assets/govelogoo.png";
+import SrilankaFlag from "../assets/Srilanka_flag.png";
+import Logo from "../assets/logo.png";
+
+const navItems = [
+  { label: "Home", path: "/" },
+  { label: "Services", path: "/services" },
+  { label: "Research", path: "/research" },
+  { label: "Training & Certification", path: "/trainingandcertification" },
+  { label: "Regularity Info", path: "/regularityinfo" },
+  { label: "Industry Info", path: "/Industryinfo" },
+  { label: "Support", path: "/support" },
+  { label: "About Us", path: "/aboutus" },
+];
+
+// Reusable LanguageSwitcher
+const LanguageSwitcher = ({ className = "", size = "h-10 text-sm" }) => (
+  <div
+    className={`flex bg-gray-200 rounded overflow-hidden items-center ${size} ${className}`}
+  >
+    <button className="px-4 bg-[#8DC63E] text-white h-full">සිං</button>
+    <button className="px-4 text-gray-600 h-full">தமிழ்</button>
+    <button className="px-4 text-gray-600 h-full">Eng</button>
+  </div>
+);
+
+const Header = () => {
+  const [menuOpen, setMenuOpen] = useState(false);
+  const location = useLocation();
+
+  return (
+    <header className="w-full fixed top-0 z-50 shadow">
+      {/* Top header */}
+      <div className="bg-white shadow-sm">
+        <div className="flex flex-col md:flex-row justify-between items-center px-6 md:px-16 py-2">
+          {/* Logos & Mobile Menu */}
+          <div className="flex items-center justify-between w-full md:w-auto">
+            <div className="flex items-center space-x-2 md:space-x-3">
+              <img
+                src={GovernmentLogo}
+                alt="Government Logo"
+                className="h-10 md:h-14 w-auto pb-1"
+              />
+              <img src={Logo} alt="Main Logo" className="h-8 md:h-12 w-auto" />
+            </div>
+            <button
+              className="md:hidden p-2"
+              onClick={() => setMenuOpen(!menuOpen)}
+            >
+              {menuOpen ? (
+                <X className="w-6 h-6" />
+              ) : (
+                <Menu className="w-6 h-6" />
+              )}
+            </button>
+          </div>
+
+          {/* Desktop Contact Info */}
+          <div className="hidden md:flex items-center space-x-6 text-sm text-gray-600">
+            <div className="flex items-center space-x-2">
+              <Phone className="w-4 h-4" />
+              <span>+94 011 234 34 45</span>
+            </div>
+            <div className="flex items-center space-x-2">
+              <Mail className="w-4 h-4" />
+              <span>info@cida.gov.lk</span>
+            </div>
+            <div className="flex items-center space-x-2">
+              <Clock className="w-4 h-4" />
+              <span>Mon - Fri: 8:30 - 4:15</span>
+            </div>
+            <img src={SrilankaFlag} alt="Sri Lanka Flag" className="w-6 h-4" />
+            <LanguageSwitcher />
+          </div>
+        </div>
+
+        {/* Mobile Contact */}
+        <div className="md:hidden px-4 py-2 bg-gray-50 text-sm text-gray-600 overflow-x-auto flex space-x-4">
+          <div className="flex items-center space-x-2 shrink-0">
+            <Phone className="w-4 h-4" />
+            <span>+94 011 234 34 45</span>
+          </div>
+          <div className="flex items-center space-x-2 shrink-0">
+            <Mail className="w-4 h-4" />
+            <span>info@cida.gov.lk</span>
+          </div>
+          <div className="flex items-center space-x-2 shrink-0">
+            <Clock className="w-4 h-4" />
+            <span>8:30 - 4:15</span>
+          </div>
+        </div>
+      </div>
+
+      {/* Navigation Bar */}
+      <div className="bg-[#8DC63E] w-full">
+        {/* Desktop Nav */}
+        <nav className="hidden md:flex justify-end px-10 md:px-16 py-6 space-x-12">
+          {navItems.map((item, index) => {
+            const isActive = location.pathname === item.path;
+            return (
+              <Link
+                key={index}
+                to={item.path}
+                className="group relative font-medium text-sm lg:text-base text-white"
+              >
+                {item.label}
+                <span
+                  className={`absolute left-0 -bottom-1 h-0.5 bg-white transition-all duration-300 ${
+                    isActive ? "w-full" : "w-0 group-hover:w-full"
+                  }`}
+                ></span>
+              </Link>
+            );
+          })}
+        </nav>
+
+        {/* Mobile Menu */}
+        {menuOpen && (
+          <div className="md:hidden flex flex-col p-5 bg-[#7cb42e] space-y-1">
+            {navItems.map((item, index) => {
+              const isActive = location.pathname === item.path;
+              return (
+                <Link
+                  key={index}
+                  to={item.path}
+                  onClick={() => setMenuOpen(false)}
+                  className={`font-medium py-2 px-3 rounded text-white ${
+                    isActive ? "bg-[#6aa326]" : "hover:bg-[#6aa326]"
+                  }`}
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
+            <div className="flex justify-center mt-2 pt-2 border-t border-green-100">
+              <LanguageSwitcher className="h-8 text-sm" />
+            </div>
+          </div>
+        )}
+      </div>
+    </header>
+  );
+};
+
+export default Header;
+</file>
+
+<file path="src/Components/IndustryInfo.jsx">
+import React from "react";
+import DecorationSection from "../Components/IndustryInfo/DecorationSection";
+// You can also import other sections if needed
+// import SomeOtherSection from "./SomeOtherSection";
+
+const IndustryInfo = () => {
+  return (
+    <div className="w-full">
+      {/* Decoration / Info Section */}
+      <DecorationSection />
+
+      {/* Add other sections here if needed */}
+      {/* <SomeOtherSection /> */}
+    </div>
+  );
+};
+
+export default IndustryInfo;
+</file>
+
+<file path="src/Components/RegularityInfo.jsx">
+import React from "react";
+import RegularityInfo from "../Components/Regularityinfo/RegularityInfo";
+// You can also add other sections if needed, e.g. DecorationSection
+// import DecorationSection from "./DecorationSection/DecorationSection";
+
+const RegularityInfoPage = () => {
+  return (
+    <div className="w-full">
+      {/* Main Regularity Info Section */}
+      <RegularityInfo />
+
+      {/* Optional: other sections */}
+      {/* <DecorationSection /> */}
+    </div>
+  );
+};
+
+export default RegularityInfoPage;
+</file>
+
+<file path="src/Components/Researchpage.jsx">
+import React from "react";
+import { Link } from "react-router-dom";
+import research1 from "../assets/research1.png";
+import research2 from "../assets/research2.png";
+import research3 from "../assets/research3.png";
+
+import BannerSection from "./BannerSection.jsx";
+
+import {  ArrowRight,Search as SearchIcon } from "lucide-react";
+
+const Researchpage = () => {
+  return (
+    <div className="w-full  pt-36  ">
+
+      {/* ================= Banner Section ================= */}
+
+<BannerSection first_title={"Our Research"} second_title={"& Developments"} images={[research1 , research2, research3]} description={"Ut enim ad minim veniam, quis nostr exercitation ullamco laboris nisi ut aliquip ex commodo."} highlight={"Research "} />
+
+      {/* ================= Research Content Section ================= */}
+      <div className=" mx-auto py-12  px-10 md:px-16 ">
+        {/* Introduction Section */}
+        
+
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 ">
+          {/* Research Cards Column */}
+          <div className="lg:col-span-2 space-y-8">
+
+            {/* Card 1 */}
+              <div className="max-w-6xl mx-auto p-6 font-sans bg-white rounded-lg shadow-md border-r-4 border-[#8DC63E]">
+      <div className="flex flex-col md:flex-row">
+        {/* Image on the left side */}
+        <div className="md:w-2/5 mb-6 md:mb-0 md:pr-6">
+          <div className="bg-blue-100 rounded-lg overflow-hidden h-full flex items-center justify-center">
+            <img src={research1} alt="Image" className="w-full h-full object-cover" />
+          </div>
+        </div>
+        
+        {/* Content on the right side */}
+        <div className="md:w-3/5">
+          {/* Header */}
+          <div className="mb-2">
+            <h1 className="text-4xl font-semibold text-[#8DC63E] ">Take CIDA example site</h1>
+            <h1 className="text-4xl font-semibold text-[#8DC63E]">do this sample</h1>
+          </div>
+          
+          {/* Date */}
+          <div className="mb-4">
+            <p className="text-sm font-medium text-[#818285]">23 May 2025</p>
+          </div>
+          
+          {/* Content */}
+          <div className="mb-6">
+            <p className="text-black leading-relaxed">
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
+              Lorem Ipsum has been the industry's typesetting industry. Lorem Ipsum has be 
+              standard dummy text ever since.
+            </p>
+          </div>
+          
+          {/* See More Link */}
+          <div>
+            <button className="mt-4 flex items-center gap-2 px-7 py-2 bg-white text-[#8DC63E] rounded-full hover:bg-[#77a92f] transition border-2 border-[#8DC63E]" >
+                    See More <ArrowRight size={16} />
+                  </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+            {/* Card 2 */}
+              <div className="max-w-6xl mx-auto p-6 font-sans bg-white rounded-lg shadow-md border-r-4 border-[#8DC63E]">
+      <div className="flex flex-col md:flex-row">
+        {/* Image on the left side */}
+        <div className="md:w-2/5 mb-6 md:mb-0 md:pr-6">
+          <div className="bg-blue-100 rounded-lg overflow-hidden h-full flex items-center justify-center">
+            <img src={research2} alt="Image" className="w-full h-full object-cover" />
+          </div>
+        </div>
+        
+        {/* Content on the right side */}
+        <div className="md:w-3/5">
+          {/* Header */}
+          <div className="mb-2">
+            <h1 className="text-4xl font-semibold text-[#8DC63E]">Take CIDA example site</h1>
+            <h1 className="text-4xl font-semibold text-[#8DC63E]">do this sample</h1>
+          </div>
+          
+          {/* Date */}
+          <div className="mb-4">
+            <p className="text-sm font-medium text-[#818285]">23 May 2025</p>
+          </div>
+          
+          {/* Content */}
+          <div className="mb-6">
+            <p className="text-black leading-relaxed">
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
+              Lorem Ipsum has been the industry's typesetting industry. Lorem Ipsum has be 
+              standard dummy text ever since.
+            </p>
+          </div>
+          
+          {/* See More Link */}
+          <div>
+            <button className="mt-4 flex items-center gap-2 px-7 py-2 bg-white text-[#8DC63E] rounded-full hover:bg-[#77a92f] transition border-2 border-[#8DC63E]" >
+                    See More <ArrowRight size={16} />
+                  </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+            {/* Card 3 */}
+               <div className="max-w-6xl mx-auto p-6 font-sans bg-white rounded-lg shadow-md border-r-4 border-[#8DC63E]">
+      <div className="flex flex-col md:flex-row">
+        {/* Image on the left side */}
+        <div className="md:w-2/5 mb-6 md:mb-0 md:pr-6">
+          <div className="bg-blue-100 rounded-lg overflow-hidden h-full flex items-center justify-center">
+            <img src={research3} alt="Image" className="w-full h-full object-cover" />
+          </div>
+        </div>
+        
+        {/* Content on the right side */}
+        <div className="md:w-3/5">
+          {/* Header */}
+          <div className="mb-2">
+            <h1 className="text-4xl font-semibold text-[#8DC63E]">Take CIDA example site</h1>
+            <h1 className="text-4xl font-semibold text-[#8DC63E]">do this sample</h1>
+          </div>
+          
+          {/* Date */}
+          <div className="mb-4">
+            <p className="text-sm font-medium text-[#818285]">23 May 2025</p>
+          </div>
+          
+          {/* Content */}
+          <div className="mb-6">
+           <p className="text-black leading-relaxed">
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
+              Lorem Ipsum has been the industry's typesetting industry. Lorem Ipsum has be 
+              standard dummy text ever since.
+            </p>
+          </div>
+          
+          {/* See More Link */}
+          <div>
+            <button className="mt-4 flex items-center gap-2 px-7 py-2 bg-white text-[#8DC63E] rounded-full hover:bg-[#77a92f] transition border-2 border-[#8DC63E]" >
+                    See More <ArrowRight size={16} />
+                  </button>
+          </div>
+        </div>
+      </div>
+    </div>
+          </div>
+
+
+
+
+
+          
+
+
+
+
+          
+
+          {/* Search Sidebar */}
+          <div className="bg-[#CDCDCD]  shadow-lg p-6 pr-30 top-24 h-fit bg-opacity-30 ">
+  
+
+  {/* Category Section */}
+  {/* Search */}
+  <div className="w-full mb-6">
+    <SearchPill />
+  </div>
+  <div className="mb-8">
+    <h4 className="text-lg font-semibold text-[#818285] mb-3">Category</h4>
+    <p className="text-sm text-[#818285] leading-relaxed">
+      Use either our existing versions, due to real considerations or license
+      statement and us display an examination.
+    </p>
+  </div>
+
+  {/* Science Section */}
+  <div>
+    <h4 className="text-lg font-semibold text-[#818285] mb-4">Science</h4>
+    <ul className="space-y-2">
+      {["Technology", "Constructions", "Mechanical", "News"].map((item) => (
+        <li
+          key={item}
+          className="text-[#818285] hover:text-[#8DC63E] cursor-pointer transition-all duration-200 pl-3 border-l-2 border-transparent hover:border-[#8DC63E]"
+        >
+          {item}
+        </li>
+      ))}
+    </ul>
+  </div>
+</div>
+
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Researchpage;
+
+
+function SearchPill() {
+  return (
+    <div className="relative w-full">   {/* 👈 Sidebar box width ekata fit wenawa */}
+      <label className="sr-only">Search</label>
+      <input
+        type="text"
+        placeholder="Search your thinks"
+        className="bg-[#D9D9D9] h-11 w-full rounded-full pl-5 pr-16 text-[#9F9F9F]
+                   placeholder:text-gray-400
+                   focus:outline-none focus:ring-2 focus:ring-lime-500"
+      />
+      <button
+        type="button"
+        aria-label="Search"
+        className="absolute right-1 top-1/2 -translate-y-1/2
+                   w-10 h-10 rounded-full bg-lime-500 text-white
+                   grid place-items-center shadow
+                   hover:bg-lime-600 focus:outline-none focus:ring-2 focus:ring-lime-500"
+      >
+        <SearchIcon size={18} />
+      </button>
+    </div>
+  );
+}
+</file>
+
+<file path="src/Components/Services.jsx">
+import React, { useState } from "react";
+import { Link } from "react-router-dom";
+import Bannercover from "../assets/Bannercover.png";
+import Research1 from "../assets/research3.png";
+import Tabs from "../Components/Services/Tabs";
+import FilterBar from "../Components/Services/FilterBar";
+import CardGrid from "../Components/Services/CardGrid";
+import Pagination from "../Components/Services/Pagination";
+import CertificateSearch from "../Components/Services/CertificateSearch"; // ✅ Import at top
+
+const images = [Research1, Research1, Research1];
+const navTabs = [
+  { id: "training", label: "Dispute Resolution Platform" },
+  { id: "cert", label: "Technical Auditing Request System" },
+];
+
+const trainingData = Array.from({ length: 25 }, (_, i) => ({
+  id: i + 1,
+  title: "Micro Service in CIDA",
+  description:
+    "Ut enim ad minim veniam, quis nostr exercitation ullamco laboris nisi ut aliquip ex commodo.",
+  image: images[i % images.length],
+}));
+
+const Services = () => {
+  const [activeTab, setActiveTab] = useState("training");
+  const [currentPage, setCurrentPage] = useState(1);
+
+  const itemsPerPage = 6;
+  const totalPages = Math.ceil(trainingData.length / itemsPerPage);
+
+  const handlePageChange = (page) => {
+    if (page < 1 || page > totalPages) return;
+    setCurrentPage(page);
+  };
+
+  return (
+    <div className="w-full pt-36">
+      {/* Banner */}
+      <div className="relative w-full h-[300px]">
+        <img src={Bannercover} alt="Banner" className="w-full h-full object-cover" />
+        <div className="absolute inset-0 bg-black/50"></div>
+        <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-4 text-white">
+          <h1 className="text-5xl font-bold -top-[20px] relative">
+            Our <span className="text-[#8DC63E]">Services</span>
+          </h1>
+          <p className="mt-4 text-lg w-full md:w-3/4 lg:w-2/3">
+            Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+          </p>
+          <div className="absolute bottom-4 left-1/2 -translate-x-1/2">
+            <Link to="/training" className="px-4 py-2 text-white rounded font-bold">
+              Home &gt; <span className="text-[#8DC63E]">Services</span>
+            </Link>
+          </div>
+        </div>
+      </div>
+
+      <div className="w-full mx-auto px-4 py-8 md:px-16">
+        {/* Tabs */}
+        <Tabs tabs={navTabs} activeTab={activeTab} onChange={setActiveTab} />
+
+        {/* Training Tab */}
+        {activeTab === "training" && (
+          <>
+            <div className="text-center p-5">
+              <p className="text-[#8DC63E] font-medium">Explore Your Services</p>
+              <p className="text-3xl text-[#818285] font-medium pb-2">
+                What we do <span className="text-[#8DC63E]">for you</span>
+              </p>
+              <p className="text-[#818285] leading-relaxed">
+                Lorem Ipsum is simply dummy text of the printing and typesetting industry...
+              </p>
+            </div>
+            <FilterBar />
+            <CardGrid
+              data={trainingData.slice(
+                (currentPage - 1) * itemsPerPage,
+                currentPage * itemsPerPage
+              )}
+            />
+            <Pagination currentPage={currentPage} totalPages={totalPages} onPageChange={handlePageChange} />
+          </>
+        )}
+
+        {/* Certification Tab */}
+        {activeTab === "cert" && <CertificateSearch />}
+      </div>
+    </div>
+  );
+};
+
+export default Services;
+</file>
+
+<file path="src/Components/Support.jsx">
+import React from 'react';
+import Support from '../Components/Support/Support';
+
+export default function SupportPage() {
+  return (
+    <Support />
+  );
+}
+</file>
+
+<file path="src/Components/Training.jsx">
+import React from "react";
+import TrainingandCertification from "./TrainingandCertification/TrainingandCertification";
+
+
+const TrainingPage = () => {
+  return <TrainingandCertification />;
+};
+
+export default TrainingPage;
+</file>
+
+<file path="src/App.css">
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+</file>
+
+<file path="src/App.jsx">
+import React from 'react';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+
+import Header from './Components/Header';
+import Home from './Components/Homepage/Home';
+import Footer from './Components/Footer';
+import Support from './Components/Support.jsx';
+
+// Extra pages
+import Researchpage from './Components/Researchpage';
+import TrainingandCertification from './Components/Training.jsx';
+import RegularityInfo from './Components/RegularityInfo.jsx';
+import AboutUs from './Components/AboutUs.jsx';
+import Services from './Components/Services.jsx';
+import IndustryInfo from './Components/IndustryInfo.jsx';
+
+// Scroll to top component
+import ScrollToTop from './Components/Features/ScrollToTop.jsx';
+
+// 404 Not Found Page
+function NotFound() {
+  return (
+    <div className="flex flex-col items-center justify-center h-[70vh] text-center">
+      <h1 className="text-6xl font-bold text-[#8DC63E]">404</h1>
+      <p className="text-xl mt-4">Page Not Found</p>
+      <a href="/" className="mt-4 text-[#8DC63E] underline">Go Back Home</a>
+    </div>
+  );
+}
+
+function App() {
+  return (
+    <Router>
+      <ScrollToTop /> {/* <-- Add ScrollToTop here */}
+
+      <div>
+        {/* Top header */}
+        <Header />
+
+        {/* Page Routes */}
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/research" element={<Researchpage />} />
+          <Route path="/trainingandcertification" element={<TrainingandCertification />} />
+          <Route path="/support" element={<Support />} />
+          <Route path="/regularityinfo" element={<RegularityInfo />} />
+          <Route path="/aboutus" element={<AboutUs />} />
+          <Route path="/services" element={<Services />} />
+          <Route path="/industryinfo" element={<IndustryInfo />} />
+
+          {/* Catch-all route for 404 */}
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+
+        {/* Footer */}
+        <Footer />
+      </div>
+    </Router>
+  );
+}
+
+export default App;
+</file>
+
+<file path="src/index.css">
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+</file>
+
+<file path="src/main.jsx">
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './index.css'
+import App from './App.jsx'
+
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+)
+</file>
+
+<file path=".gitignore">
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+</file>
+
+<file path="eslint.config.js">
+import js from '@eslint/js'
+import globals from 'globals'
+import reactHooks from 'eslint-plugin-react-hooks'
+import reactRefresh from 'eslint-plugin-react-refresh'
+import { defineConfig, globalIgnores } from 'eslint/config'
+
+export default defineConfig([
+  globalIgnores(['dist']),
+  {
+    files: ['**/*.{js,jsx}'],
+    extends: [
+      js.configs.recommended,
+      reactHooks.configs['recommended-latest'],
+      reactRefresh.configs.vite,
+    ],
+    languageOptions: {
+      ecmaVersion: 2020,
+      globals: globals.browser,
+      parserOptions: {
+        ecmaVersion: 'latest',
+        ecmaFeatures: { jsx: true },
+        sourceType: 'module',
+      },
+    },
+    rules: {
+      'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z_]' }],
+    },
+  },
+])
+</file>
+
+<file path="index.html">
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite + React</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+</file>
+
+<file path="package.json">
+{
+  "name": "client",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.0.0",
+    "@fortawesome/free-solid-svg-icons": "^7.0.0",
+    "@fortawesome/react-fontawesome": "^0.2.3",
+    "carousel": "^0.0.3",
+    "flowbite-react": "^0.12.7",
+    "lucide-react": "^0.427.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-icons": "^5.5.0",
+    "react-router-dom": "^7.8.2",
+    "react-slick": "^0.31.0",
+    "slick-carousel": "^1.8.1",
+    "swiper": "^11.2.10"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.29.0",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.5.2",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^9.29.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "globals": "^16.2.0",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.17",
+    "vite": "^7.0.0"
+  }
+}
+</file>
+
+<file path="postcss.config.js">
+export default {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  },
+}
+</file>
+
+<file path="README.md">
+# React + Vite
+
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+
+Currently, two official plugins are available:
+
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+
+## Expanding the ESLint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+</file>
+
+<file path="tailwind.config.js">
+module.exports = {
+  content: [
+    './public/index.html',
+    './src/**/*.{html,js,jsx}',
+    './components/**/*.{html,js,jsx}'
+  ],
+  theme: {
+    extend: {
+      fontFamily: {
+        poppins: ['Poppins', 'sans-serif'], // Add Poppins here
+      },
+    },
+  },
+  plugins: [],
+};
+</file>
+
+<file path="vite.config.js">
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+
+// https://vite.dev/config/
+export default defineConfig({
+  plugins: [react()],
+})
+</file>
+
+</files>

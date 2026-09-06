@@ -1,0 +1,32 @@
+export const slides = [
+  {
+    image: "slide1.png",
+    title1: "The ",
+    titleend: "Smart",
+    title2: "Choice For",
+    titleend2: " Future",
+    subtitle: "Lorem Ipsum is simply dummy text of the printing and typesetting industry...",
+    buttonText1: "Get Start",
+    buttonText2: "Our rate",
+  },
+  {
+    image: "slide2.png",
+    title1: "Building ",
+    titleend: "Dreams",
+    title2: "Creating your ",
+    titleend2: " Futures",
+    subtitle: "Lorem Ipsum is simply dummy text of the printing and typesetting industry...",
+    buttonText1: "Get Start",
+    buttonText2: "Our rate",
+  },
+  {
+    image: "slide3.png",
+    title1: "Empowering ",
+    titleend: "your Ideas",
+    title2: "Inspiring ",
+    titleend2: " of Growth",
+    subtitle: "Lorem Ipsum is simply dummy text of the printing and typesetting industry...",
+    buttonText1: "Get Start",
+    buttonText2: "Our rate",
+  },
+];
