@@ -1,12 +1,49 @@
-# React + Vite
+# CIDA Revamp Site
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Revamped website for the Construction Industry Development Authority (CIDA) organization.
 
-Currently, two official plugins are available:
+## Description
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This repository contains a complete revamp of the CIDA website, featuring modern design, improved UI/UX, and enhanced performance.
 
-## Expanding the ESLint configuration
+## Technology Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- Modern CSS/ Styling
+- Responsive design
+
+## Getting Started
+
+```bash
+# Install dependencies
+npm install
+
+# Run development server
+npm run dev
+
+# Build for production
+npm run build
+```
+
+## Features
+
+- Modern website design
+- Responsive layout
+- Improved UI/UX
+- Better performance
+- Accessible design
+
+## Project Structure
+
+```
+src/
+├── components/     # React components
+├── pages/         # Page components
+├── styles/        # CSS/styling
+└── assets/        # Images, icons, etc.
+```
+
+---
+
+**Built with React + Vite** - Modern frontend stack for fast development and performance.
